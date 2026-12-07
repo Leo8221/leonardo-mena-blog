@@ -452,48 +452,43 @@
     "prices": {
       "components": [
         {
-          "component": "Transporte",
-          "contribution": 1.57,
+          "component": "Bebidas Alcohólicas y Tabaco",
+          "contribution": 1.72,
           "pressure": 100
         },
         {
-          "component": "Bebidas Alcohólicas y Tabaco",
-          "contribution": 0.78,
-          "pressure": 50
+          "component": "Comunicaciones",
+          "contribution": -1.13,
+          "pressure": 66
         },
         {
-          "component": "Restaurantes y Hoteles",
-          "contribution": 0.48,
-          "pressure": 30.6
-        },
-        {
-          "component": "Bienes y Servicios Diversos",
-          "contribution": 0.46,
-          "pressure": 29.5
+          "component": "Transporte",
+          "contribution": 0.88,
+          "pressure": 51.1
         },
         {
           "component": "Alimentos y Bebidas no Alcohólicas",
-          "contribution": 0.41,
-          "pressure": 26
+          "contribution": 0.86,
+          "pressure": 49.8
         },
         {
-          "component": "Muebles",
-          "contribution": 0.4,
-          "pressure": 25.7
+          "component": "Restaurantes y Hoteles",
+          "contribution": 0.46,
+          "pressure": 27
         },
         {
-          "component": "Comunicaciones",
-          "contribution": 0.37,
-          "pressure": 23.8
+          "component": "Prendas de Vestir y Calzado",
+          "contribution": -0.4,
+          "pressure": 23.1
+        },
+        {
+          "component": "Bienes y Servicios Diversos",
+          "contribution": 0.29,
+          "pressure": 16.7
         }
       ],
       "passThrough": [],
       "timeline": [
-        {
-          "period": "Ene 2026",
-          "headline": 4.984,
-          "core": 4.8923
-        },
         {
           "period": "Feb 2026",
           "headline": 4.6724,
@@ -538,6 +533,11 @@
           "period": "Oct 2026",
           "headline": 5.1431,
           "core": 4.5391
+        },
+        {
+          "period": "Nov 2026",
+          "headline": 4.9135,
+          "core": 4.4159
         }
       ]
     },
@@ -811,7 +811,7 @@
   "liveDataCutoff": {
     "macro": "Oct 2026",
     "policyRate": "Dic 2026",
-    "prices": "Oct 2026",
+    "prices": "Nov 2026",
     "trade": "2026 T2",
     "labor": "2026 T2",
     "sectors": "2026 T2",
@@ -821,9 +821,9 @@
     "name": "Atlas",
     "shortName": "Atlas"
   },
-  "generatedAt": "2026-12-06T03:00:15.038Z",
+  "generatedAt": "2026-12-07T03:01:40.929Z",
   "sourceRun": {
-    "generatedAt": "2026-12-06T03:00:08Z",
+    "generatedAt": "2026-12-07T03:01:34Z",
     "manifestVersion": 1,
     "summary": {
       "total": 20,
@@ -845,7 +845,7 @@
         "discovered": null,
         "selected": null,
         "downloaded": null,
-        "modifiedAt": "2026-12-06T02:57:49Z",
+        "modifiedAt": "2026-12-07T02:59:24Z",
         "md5": "",
         "usedBy": [
           "build-map-assets.R"
@@ -863,7 +863,7 @@
         "discovered": null,
         "selected": null,
         "downloaded": null,
-        "modifiedAt": "2026-12-06T02:59:52Z",
+        "modifiedAt": "2026-12-07T03:01:25Z",
         "md5": "d322c449484d8abc89587f4f804545d4",
         "usedBy": [
           "build-map-assets.R"
@@ -881,7 +881,7 @@
         "discovered": null,
         "selected": null,
         "downloaded": null,
-        "modifiedAt": "2026-12-06T02:59:52Z",
+        "modifiedAt": "2026-12-07T03:01:25Z",
         "md5": "e31818c3849d928234aa54ff0c62ad46",
         "usedBy": [
           "build-map-assets.R"
@@ -899,7 +899,7 @@
         "discovered": null,
         "selected": null,
         "downloaded": null,
-        "modifiedAt": "2026-12-06T02:57:49Z",
+        "modifiedAt": "2026-12-07T02:59:24Z",
         "md5": "",
         "usedBy": [
           "build-article-visuals.R"
@@ -917,7 +917,7 @@
         "discovered": null,
         "selected": null,
         "downloaded": null,
-        "modifiedAt": "2026-12-06T02:59:52Z",
+        "modifiedAt": "2026-12-07T03:01:25Z",
         "md5": "67ca1da92976758f59b314c16475206c",
         "usedBy": [
           "build-article-visuals.R"
@@ -935,7 +935,7 @@
         "discovered": null,
         "selected": null,
         "downloaded": null,
-        "modifiedAt": "2026-12-06T02:59:52Z",
+        "modifiedAt": "2026-12-07T03:01:25Z",
         "md5": "226b4db570fb0e107cf1d166450be3c1",
         "usedBy": [
           "build-article-visuals.R"
@@ -953,7 +953,7 @@
         "discovered": null,
         "selected": null,
         "downloaded": null,
-        "modifiedAt": "2026-12-06T02:59:52Z",
+        "modifiedAt": "2026-12-07T03:01:25Z",
         "md5": "d5b5f62dcb3b7295db679eda8ac64185",
         "usedBy": [
           "build-article-visuals.R"
@@ -971,7 +971,7 @@
         "discovered": null,
         "selected": null,
         "downloaded": null,
-        "modifiedAt": "2026-12-06T02:59:52Z",
+        "modifiedAt": "2026-12-07T03:01:25Z",
         "md5": "1978ad56bb09c68b463d86890fd87abc",
         "usedBy": [
           "build-article-visuals.R"
@@ -989,7 +989,7 @@
         "discovered": null,
         "selected": null,
         "downloaded": null,
-        "modifiedAt": "2026-12-06T02:59:52Z",
+        "modifiedAt": "2026-12-07T03:01:25Z",
         "md5": "e14445e6783730b92d7ae21c37a029a2",
         "usedBy": [
           "build-article-visuals.R"
@@ -1021,7 +1021,7 @@
         "kind": "dataset",
         "status": "downloaded",
         "required": false,
-        "bytes": 444894,
+        "bytes": 445587,
         "discovered": 30,
         "selected": 4,
         "downloaded": 4,
@@ -1111,7 +1111,7 @@
         "kind": "dataset",
         "status": "downloaded",
         "required": false,
-        "bytes": 358990,
+        "bytes": 359143,
         "discovered": 14,
         "selected": 1,
         "downloaded": 1,
@@ -1133,7 +1133,7 @@
         "discovered": null,
         "selected": null,
         "downloaded": null,
-        "modifiedAt": "2026-12-06T03:00:06Z",
+        "modifiedAt": "2026-12-07T03:01:33Z",
         "md5": "086979351b0bd4590c91a4762ce69a69",
         "usedBy": [
           "build-atlas-data.mjs"
@@ -1151,7 +1151,7 @@
         "discovered": null,
         "selected": null,
         "downloaded": null,
-        "modifiedAt": "2026-12-06T03:00:06Z",
+        "modifiedAt": "2026-12-07T03:01:33Z",
         "md5": "498d91580e23c366a428d54195b8e289",
         "usedBy": [
           "build-atlas-data.mjs"
@@ -1169,7 +1169,7 @@
         "discovered": null,
         "selected": null,
         "downloaded": null,
-        "modifiedAt": "2026-12-06T03:00:07Z",
+        "modifiedAt": "2026-12-07T03:01:33Z",
         "md5": "77ea99e05047e482a0140aff3e6b51a8",
         "usedBy": [
           "build-atlas-data.mjs"
@@ -1187,7 +1187,7 @@
         "discovered": null,
         "selected": null,
         "downloaded": null,
-        "modifiedAt": "2026-12-06T03:00:08Z",
+        "modifiedAt": "2026-12-07T03:01:34Z",
         "md5": "52fd936ed9acb6fb1cc1271bd674844e",
         "usedBy": [
           "build-atlas-data.mjs"
@@ -1197,11 +1197,11 @@
     ]
   },
   "liveData": {
-    "generatedAt": "2026-12-06T03:00:09Z",
+    "generatedAt": "2026-12-07T03:01:35Z",
     "dataCutoff": {
       "macro": "Oct 2026",
       "policyRate": "Dic 2026",
-      "prices": "Oct 2026",
+      "prices": "Nov 2026",
       "trade": "2026 T2",
       "labor": "2026 T2",
       "sectors": "2026 T2",
@@ -1376,7 +1376,7 @@
         "label": "BCRD",
         "detail": "Excel oficiales de IPC general, subyacente e IPC por grupos.",
         "dataMode": "Automático",
-        "updated": "Oct 2026",
+        "updated": "Nov 2026",
         "methodology": [
           "Se descargan los Excel oficiales de precios del BCRD.",
           "La inflación general y subyacente usa variación interanual mensual.",
