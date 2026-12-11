@@ -26,61 +26,61 @@
   </clipPath>
 </defs>
 <g clip-path='url(#cpMC4wMHw3MjAuMDB8MC4wMHw0MzIuMDA=)'>
-<rect x='0.000000000000064' y='-0.00000000000011' width='720.00' height='432.00' style='stroke-width: 1.26; stroke: none; fill: #F7F7F4;' />
+<rect x='0.00' y='0.000000000000057' width='720.00' height='432.00' style='stroke-width: 1.26; stroke: none; fill: #F7F7F4;' />
 </g>
 <defs>
-  <clipPath id='cpMTM0LjU3fDcxMi4wM3w2Mi42NHwzNTkuMjA='>
-    <rect x='134.57' y='62.64' width='577.46' height='296.56' />
+  <clipPath id='cpMTQ2LjAyfDcxMi4wM3w2My45M3wzNTcuOTU='>
+    <rect x='146.02' y='63.93' width='566.01' height='294.02' />
   </clipPath>
 </defs>
-<g clip-path='url(#cpMTM0LjU3fDcxMi4wM3w2Mi42NHwzNTkuMjA=)'>
-<polyline points='248.31,359.20 248.31,62.64 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
-<polyline points='423.30,359.20 423.30,62.64 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
-<polyline points='598.29,359.20 598.29,62.64 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
-<line x1='598.29' y1='359.20' x2='598.29' y2='62.64' style='stroke-width: 1.26; stroke: #7F7F7F; stroke-dasharray: 6.73,6.73; stroke-linecap: butt;' />
-<polyline points='600.71,323.90 600.71,309.78 ' style='stroke-width: 1.71; stroke: #73695F; stroke-linecap: butt;' />
-<polyline points='600.71,316.84 595.78,316.84 ' style='stroke-width: 1.71; stroke: #73695F; stroke-linecap: butt;' />
-<polyline points='595.78,323.90 595.78,309.78 ' style='stroke-width: 1.71; stroke: #73695F; stroke-linecap: butt;' />
-<polyline points='554.15,182.68 554.15,168.55 ' style='stroke-width: 1.71; stroke: #73695F; stroke-linecap: butt;' />
-<polyline points='554.15,175.62 290.93,175.62 ' style='stroke-width: 1.71; stroke: #73695F; stroke-linecap: butt;' />
-<polyline points='290.93,182.68 290.93,168.55 ' style='stroke-width: 1.71; stroke: #73695F; stroke-linecap: butt;' />
-<polyline points='646.57,253.29 646.57,239.17 ' style='stroke-width: 1.71; stroke: #73695F; stroke-linecap: butt;' />
-<polyline points='646.57,246.23 494.56,246.23 ' style='stroke-width: 1.71; stroke: #73695F; stroke-linecap: butt;' />
-<polyline points='494.56,253.29 494.56,239.17 ' style='stroke-width: 1.71; stroke: #73695F; stroke-linecap: butt;' />
-<polyline points='478.08,112.07 478.08,97.94 ' style='stroke-width: 1.71; stroke: #73695F; stroke-linecap: butt;' />
-<polyline points='478.08,105.01 183.84,105.01 ' style='stroke-width: 1.71; stroke: #73695F; stroke-linecap: butt;' />
-<polyline points='183.84,112.07 183.84,97.94 ' style='stroke-width: 1.71; stroke: #73695F; stroke-linecap: butt;' />
-<circle cx='598.24' cy='316.84' r='5.75' style='stroke-width: 0.84; stroke: #B3B3B3; fill: #B3B3B3;' />
-<circle cx='409.92' cy='175.62' r='5.75' style='stroke-width: 0.84; stroke: #6B7554; fill: #6B7554;' />
-<circle cx='567.35' cy='246.23' r='5.75' style='stroke-width: 0.84; stroke: #343A40; fill: #343A40;' />
-<circle cx='299.99' cy='105.01' r='5.75' style='stroke-width: 0.84; stroke: #C86448; fill: #C86448;' />
-<text x='598.24' y='303.41' text-anchor='middle' style='font-size: 13.00px; font-weight: bold;fill: #1A1512; font-family: "Liberation Sans";' textLength='26.72px' lengthAdjust='spacingAndGlyphs'>0 pp</text>
-<text x='409.92' y='162.19' text-anchor='middle' style='font-size: 13.00px; font-weight: bold;fill: #1A1512; font-family: "Liberation Sans";' textLength='49.12px' lengthAdjust='spacingAndGlyphs'>-10.8 pp</text>
-<text x='567.35' y='232.80' text-anchor='middle' style='font-size: 13.00px; font-weight: bold;fill: #1A1512; font-family: "Liberation Sans";' textLength='41.89px' lengthAdjust='spacingAndGlyphs'>-1.8 pp</text>
-<text x='299.99' y='91.58' text-anchor='middle' style='font-size: 13.00px; font-weight: bold;fill: #1A1512; font-family: "Liberation Sans";' textLength='38.28px' lengthAdjust='spacingAndGlyphs'>-17 pp</text>
+<g clip-path='url(#cpMTQ2LjAyfDcxMi4wM3w2My45M3wzNTcuOTU=)'>
+<polyline points='257.51,357.95 257.51,63.93 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
+<polyline points='429.03,357.95 429.03,63.93 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
+<polyline points='600.54,357.95 600.54,63.93 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
+<line x1='600.54' y1='357.95' x2='600.54' y2='63.93' style='stroke-width: 1.26; stroke: #7F7F7F; stroke-dasharray: 6.73,6.73; stroke-linecap: butt;' />
+<polyline points='602.92,322.95 602.92,308.95 ' style='stroke-width: 1.71; stroke: #73695F; stroke-linecap: butt;' />
+<polyline points='602.92,315.95 598.08,315.95 ' style='stroke-width: 1.71; stroke: #73695F; stroke-linecap: butt;' />
+<polyline points='598.08,322.95 598.08,308.95 ' style='stroke-width: 1.71; stroke: #73695F; stroke-linecap: butt;' />
+<polyline points='557.28,182.94 557.28,168.94 ' style='stroke-width: 1.71; stroke: #73695F; stroke-linecap: butt;' />
+<polyline points='557.28,175.94 299.28,175.94 ' style='stroke-width: 1.71; stroke: #73695F; stroke-linecap: butt;' />
+<polyline points='299.28,182.94 299.28,168.94 ' style='stroke-width: 1.71; stroke: #73695F; stroke-linecap: butt;' />
+<polyline points='647.87,252.94 647.87,238.94 ' style='stroke-width: 1.71; stroke: #73695F; stroke-linecap: butt;' />
+<polyline points='647.87,245.94 498.87,245.94 ' style='stroke-width: 1.71; stroke: #73695F; stroke-linecap: butt;' />
+<polyline points='498.87,252.94 498.87,238.94 ' style='stroke-width: 1.71; stroke: #73695F; stroke-linecap: butt;' />
+<polyline points='482.72,112.93 482.72,98.93 ' style='stroke-width: 1.71; stroke: #73695F; stroke-linecap: butt;' />
+<polyline points='482.72,105.93 194.32,105.93 ' style='stroke-width: 1.71; stroke: #73695F; stroke-linecap: butt;' />
+<polyline points='194.32,112.93 194.32,98.93 ' style='stroke-width: 1.71; stroke: #73695F; stroke-linecap: butt;' />
+<circle cx='600.50' cy='315.95' r='5.75' style='stroke-width: 0.84; stroke: #B3B3B3; fill: #B3B3B3;' />
+<circle cx='415.91' cy='175.94' r='5.75' style='stroke-width: 0.84; stroke: #6B7554; fill: #6B7554;' />
+<circle cx='570.22' cy='245.94' r='5.75' style='stroke-width: 0.84; stroke: #343A40; fill: #343A40;' />
+<circle cx='308.16' cy='105.93' r='5.75' style='stroke-width: 0.84; stroke: #C86448; fill: #C86448;' />
+<text x='600.50' y='301.72' text-anchor='middle' style='font-size: 13.00px; font-weight: bold;fill: #1A1512; font-family: "DejaVu Sans";' textLength='32.20px' lengthAdjust='spacingAndGlyphs'>0 pp</text>
+<text x='415.91' y='161.71' text-anchor='middle' style='font-size: 13.00px; font-weight: bold;fill: #1A1512; font-family: "DejaVu Sans";' textLength='60.62px' lengthAdjust='spacingAndGlyphs'>-10.8 pp</text>
+<text x='570.22' y='231.72' text-anchor='middle' style='font-size: 13.00px; font-weight: bold;fill: #1A1512; font-family: "DejaVu Sans";' textLength='51.58px' lengthAdjust='spacingAndGlyphs'>-1.8 pp</text>
+<text x='308.16' y='91.71' text-anchor='middle' style='font-size: 13.00px; font-weight: bold;fill: #1A1512; font-family: "DejaVu Sans";' textLength='46.64px' lengthAdjust='spacingAndGlyphs'>-17 pp</text>
 </g>
 <g clip-path='url(#cpMC4wMHw3MjAuMDB8MC4wMHw0MzIuMDA=)'>
-<polyline points='134.57,359.20 134.57,62.64 ' style='stroke-width: 0.85; stroke: #D4C9BA; stroke-linecap: butt;' />
-<text x='125.50' y='320.28' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='81.95px' lengthAdjust='spacingAndGlyphs'>Edad (por año) 🎂</text>
-<text x='125.50' y='249.67' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='107.53px' lengthAdjust='spacingAndGlyphs'>Aumento del Ingreso 💰</text>
-<text x='125.50' y='179.06' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='102.52px' lengthAdjust='spacingAndGlyphs'>Educación Superior 🎓</text>
-<text x='125.50' y='108.45' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='117.53px' lengthAdjust='spacingAndGlyphs'>Tener Cuenta Bancaria 💳</text>
-<polyline points='131.33,316.84 134.57,316.84 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='131.33,246.23 134.57,246.23 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='131.33,175.62 134.57,175.62 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='131.33,105.01 134.57,105.01 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='134.57,359.20 712.03,359.20 ' style='stroke-width: 0.85; stroke: #D4C9BA; stroke-linecap: butt;' />
-<polyline points='248.31,362.44 248.31,359.20 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='423.30,362.44 423.30,359.20 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='598.29,362.44 598.29,359.20 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<text x='248.31' y='375.15' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='14.45px' lengthAdjust='spacingAndGlyphs'>-20</text>
-<text x='423.30' y='375.15' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='14.45px' lengthAdjust='spacingAndGlyphs'>-10</text>
-<text x='598.29' y='375.15' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='5.56px' lengthAdjust='spacingAndGlyphs'>0</text>
-<text x='423.30' y='388.03' text-anchor='middle' style='font-size: 11.00px;fill: #4A443E; font-family: "Liberation Sans";' textLength='181.75px' lengthAdjust='spacingAndGlyphs'>Impacto en Puntos Porcentuales (pp)</text>
-<text x='134.57' y='45.00' style='font-size: 13.00px;fill: #4A443E; font-family: "Liberation Sans";' textLength='352.05px' lengthAdjust='spacingAndGlyphs'>¿Cuánto reduce cada factor la probabilidad de usar efectivo?</text>
-<text x='134.57' y='24.34' style='font-size: 18.00px; font-weight: bold;fill: #1A1512; font-family: "Liberation Sans";' textLength='209.08px' lengthAdjust='spacingAndGlyphs'>Los Motores del Cambio</text>
-<text x='712.03' y='408.46' text-anchor='end' style='font-size: 9.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='228.34px' lengthAdjust='spacingAndGlyphs'>Fuente: Modelo Logit (Efectos Marginales) | ENIEF 2023.</text>
-<text x='712.03' y='418.18' text-anchor='end' style='font-size: 9.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='204.00px' lengthAdjust='spacingAndGlyphs'>Nota: Barras indican intervalo de confianza al 95%.</text>
+<polyline points='146.02,357.95 146.02,63.93 ' style='stroke-width: 0.85; stroke: #D4C9BA; stroke-linecap: butt;' />
+<text x='136.95' y='319.59' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='90.08px' lengthAdjust='spacingAndGlyphs'>Edad (por año) 🎂</text>
+<text x='136.95' y='249.59' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='119.73px' lengthAdjust='spacingAndGlyphs'>Aumento del Ingreso 💰</text>
+<text x='136.95' y='179.58' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='112.48px' lengthAdjust='spacingAndGlyphs'>Educación Superior 🎓</text>
+<text x='136.95' y='109.58' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='128.98px' lengthAdjust='spacingAndGlyphs'>Tener Cuenta Bancaria 💳</text>
+<polyline points='142.78,315.95 146.02,315.95 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='142.78,245.94 146.02,245.94 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='142.78,175.94 146.02,175.94 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='142.78,105.93 146.02,105.93 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='146.02,357.95 712.03,357.95 ' style='stroke-width: 0.85; stroke: #D4C9BA; stroke-linecap: butt;' />
+<polyline points='257.51,361.19 257.51,357.95 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='429.03,361.19 429.03,357.95 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='600.54,361.19 600.54,357.95 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<text x='257.51' y='374.31' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='16.33px' lengthAdjust='spacingAndGlyphs'>-20</text>
+<text x='429.03' y='374.31' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='16.33px' lengthAdjust='spacingAndGlyphs'>-10</text>
+<text x='600.54' y='374.31' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='6.36px' lengthAdjust='spacingAndGlyphs'>0</text>
+<text x='429.03' y='387.65' text-anchor='middle' style='font-size: 11.00px;fill: #4A443E; font-family: "DejaVu Sans";' textLength='202.88px' lengthAdjust='spacingAndGlyphs'>Impacto en Puntos Porcentuales (pp)</text>
+<text x='146.02' y='46.28' style='font-size: 13.00px;fill: #4A443E; font-family: "DejaVu Sans";' textLength='396.70px' lengthAdjust='spacingAndGlyphs'>¿Cuánto reduce cada factor la probabilidad de usar efectivo?</text>
+<text x='146.02' y='25.08' style='font-size: 18.00px; font-weight: bold;fill: #1A1512; font-family: "DejaVu Sans";' textLength='243.16px' lengthAdjust='spacingAndGlyphs'>Los Motores del Cambio</text>
+<text x='712.03' y='408.45' text-anchor='end' style='font-size: 9.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='252.14px' lengthAdjust='spacingAndGlyphs'>Fuente: Modelo Logit (Efectos Marginales) | ENIEF 2023.</text>
+<text x='712.03' y='418.17' text-anchor='end' style='font-size: 9.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='231.27px' lengthAdjust='spacingAndGlyphs'>Nota: Barras indican intervalo de confianza al 95%.</text>
 </g>
 </g>
 <style id="lm-chart-theme">/* svglite escribe colores inline. Adaptamos papel, texto y luminosidad de la

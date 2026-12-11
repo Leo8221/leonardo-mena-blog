@@ -29,60 +29,60 @@
 <rect x='0.00' y='0.00' width='720.00' height='360.00' style='stroke-width: 1.26; stroke: none; fill: #F7F7F4;' />
 </g>
 <defs>
-  <clipPath id='cpNTMuNzJ8NzEyLjAzfDYyLjY0fDMwMC4yOQ=='>
-    <rect x='53.72' y='62.64' width='658.31' height='237.65' />
+  <clipPath id='cpNTcuMTN8NzEyLjAzfDYzLjkzfDI5OS41MA=='>
+    <rect x='57.13' y='63.93' width='654.90' height='235.57' />
   </clipPath>
 </defs>
-<g clip-path='url(#cpNTMuNzJ8NzEyLjAzfDYyLjY0fDMwMC4yOQ==)'>
-<polyline points='53.72,300.29 712.03,300.29 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
-<polyline points='53.72,243.71 712.03,243.71 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
-<polyline points='53.72,187.12 712.03,187.12 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
-<polyline points='53.72,130.54 712.03,130.54 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
-<polyline points='53.72,73.96 712.03,73.96 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
-<rect x='90.44' y='220.65' width='78.49' height='79.64' style='stroke-width: 1.26; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #6B7554;' />
-<rect x='217.03' y='261.53' width='78.49' height='38.76' style='stroke-width: 1.26; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #343A40;' />
-<rect x='343.63' y='263.51' width='78.49' height='36.78' style='stroke-width: 1.26; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #343A40;' />
-<rect x='470.23' y='248.37' width='78.49' height='51.92' style='stroke-width: 1.26; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #343A40;' />
-<rect x='596.83' y='250.50' width='78.49' height='49.79' style='stroke-width: 1.26; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #343A40;' />
-<text x='129.68' y='215.95' text-anchor='middle' style='font-size: 11.38px; font-weight: bold;fill: #73695F; font-family: "Liberation Sans";' textLength='35.42px' lengthAdjust='spacingAndGlyphs'>RD$56</text>
-<text x='256.28' y='256.83' text-anchor='middle' style='font-size: 11.38px; font-weight: bold;fill: #73695F; font-family: "Liberation Sans";' textLength='35.42px' lengthAdjust='spacingAndGlyphs'>RD$27</text>
-<text x='382.88' y='258.81' text-anchor='middle' style='font-size: 11.38px; font-weight: bold;fill: #73695F; font-family: "Liberation Sans";' textLength='35.42px' lengthAdjust='spacingAndGlyphs'>RD$26</text>
-<text x='509.47' y='243.68' text-anchor='middle' style='font-size: 11.38px; font-weight: bold;fill: #73695F; font-family: "Liberation Sans";' textLength='35.42px' lengthAdjust='spacingAndGlyphs'>RD$37</text>
-<text x='636.07' y='245.80' text-anchor='middle' style='font-size: 11.38px; font-weight: bold;fill: #73695F; font-family: "Liberation Sans";' textLength='35.42px' lengthAdjust='spacingAndGlyphs'>RD$35</text>
-<line x1='53.72' y1='106.87' x2='712.03' y2='106.87' style='stroke-width: 1.28; stroke: #C62828; stroke-opacity: 0.70; stroke-dasharray: 6.83,6.83; stroke-linecap: butt;' />
-<text x='610.75' y='100.57' text-anchor='end' style='font-size: 8.54px;fill: #C62828; font-family: "Liberation Sans";' textLength='104.38px' lengthAdjust='spacingAndGlyphs'>RD$136 — cifra que circula</text>
-<text x='610.75' y='109.79' text-anchor='end' style='font-size: 8.54px;fill: #C62828; font-family: "Liberation Sans";' textLength='124.81px' lengthAdjust='spacingAndGlyphs'>(incluye obras de infraestructura)</text>
-<text x='129.68' y='283.58' text-anchor='middle' style='font-size: 7.97px;fill: #73695F; font-family: "Liberation Sans";' textLength='45.06px' lengthAdjust='spacingAndGlyphs'>Pico COVID:</text>
-<text x='129.68' y='291.71' text-anchor='middle' style='font-size: 7.97px;fill: #73695F; font-family: "Liberation Sans";' textLength='52.14px' lengthAdjust='spacingAndGlyphs'>mantenimiento</text>
-<text x='129.68' y='299.84' text-anchor='middle' style='font-size: 7.97px;fill: #73695F; font-family: "Liberation Sans";' textLength='38.91px' lengthAdjust='spacingAndGlyphs'>acumulado</text>
+<g clip-path='url(#cpNTcuMTN8NzEyLjAzfDYzLjkzfDI5OS41MA==)'>
+<polyline points='57.13,299.50 712.03,299.50 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
+<polyline points='57.13,243.41 712.03,243.41 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
+<polyline points='57.13,187.32 712.03,187.32 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
+<polyline points='57.13,131.23 712.03,131.23 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
+<polyline points='57.13,75.15 712.03,75.15 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
+<rect x='93.65' y='220.55' width='78.08' height='78.94' style='stroke-width: 1.26; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #6B7554;' />
+<rect x='219.60' y='261.08' width='78.08' height='38.42' style='stroke-width: 1.26; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #343A40;' />
+<rect x='345.54' y='263.04' width='78.08' height='36.46' style='stroke-width: 1.26; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #343A40;' />
+<rect x='471.48' y='248.04' width='78.08' height='51.46' style='stroke-width: 1.26; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #343A40;' />
+<rect x='597.42' y='250.14' width='78.08' height='49.36' style='stroke-width: 1.26; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #343A40;' />
+<text x='132.70' y='215.58' text-anchor='middle' style='font-size: 11.38px; font-weight: bold;fill: #73695F; font-family: "DejaVu Sans";' textLength='41.97px' lengthAdjust='spacingAndGlyphs'>RD$56</text>
+<text x='258.64' y='256.10' text-anchor='middle' style='font-size: 11.38px; font-weight: bold;fill: #73695F; font-family: "DejaVu Sans";' textLength='41.97px' lengthAdjust='spacingAndGlyphs'>RD$27</text>
+<text x='384.58' y='258.06' text-anchor='middle' style='font-size: 11.38px; font-weight: bold;fill: #73695F; font-family: "DejaVu Sans";' textLength='41.97px' lengthAdjust='spacingAndGlyphs'>RD$26</text>
+<text x='510.52' y='243.06' text-anchor='middle' style='font-size: 11.38px; font-weight: bold;fill: #73695F; font-family: "DejaVu Sans";' textLength='41.97px' lengthAdjust='spacingAndGlyphs'>RD$37</text>
+<text x='636.46' y='245.16' text-anchor='middle' style='font-size: 11.38px; font-weight: bold;fill: #73695F; font-family: "DejaVu Sans";' textLength='41.97px' lengthAdjust='spacingAndGlyphs'>RD$35</text>
+<line x1='57.13' y1='107.78' x2='712.03' y2='107.78' style='stroke-width: 1.28; stroke: #C62828; stroke-opacity: 0.70; stroke-dasharray: 6.83,6.83; stroke-linecap: butt;' />
+<text x='611.28' y='101.69' text-anchor='end' style='font-size: 8.54px;fill: #C62828; font-family: "DejaVu Sans";' textLength='116.53px' lengthAdjust='spacingAndGlyphs'>RD$136 — cifra que circula</text>
+<text x='611.28' y='110.91' text-anchor='end' style='font-size: 8.54px;fill: #C62828; font-family: "DejaVu Sans";' textLength='143.47px' lengthAdjust='spacingAndGlyphs'>(incluye obras de infraestructura)</text>
+<text x='132.70' y='283.06' text-anchor='middle' style='font-size: 7.97px;fill: #73695F; font-family: "DejaVu Sans";' textLength='46.84px' lengthAdjust='spacingAndGlyphs'>Pico COVID:</text>
+<text x='132.70' y='291.18' text-anchor='middle' style='font-size: 7.97px;fill: #73695F; font-family: "DejaVu Sans";' textLength='60.81px' lengthAdjust='spacingAndGlyphs'>mantenimiento</text>
+<text x='132.70' y='299.31' text-anchor='middle' style='font-size: 7.97px;fill: #73695F; font-family: "DejaVu Sans";' textLength='44.08px' lengthAdjust='spacingAndGlyphs'>acumulado</text>
 </g>
 <g clip-path='url(#cpMC4wMHw3MjAuMDB8MC4wMHwzNjAuMDA=)'>
-<polyline points='53.72,300.29 53.72,62.64 ' style='stroke-width: 0.85; stroke: #D4C9BA; stroke-linecap: butt;' />
-<text x='44.66' y='303.73' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='25.56px' lengthAdjust='spacingAndGlyphs'>RD$0</text>
-<text x='44.66' y='247.15' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='31.12px' lengthAdjust='spacingAndGlyphs'>RD$40</text>
-<text x='44.66' y='190.56' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='31.12px' lengthAdjust='spacingAndGlyphs'>RD$80</text>
-<text x='44.66' y='133.98' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='36.69px' lengthAdjust='spacingAndGlyphs'>RD$120</text>
-<text x='44.66' y='77.40' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='36.69px' lengthAdjust='spacingAndGlyphs'>RD$160</text>
-<polyline points='50.49,300.29 53.72,300.29 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='50.49,243.71 53.72,243.71 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='50.49,187.12 53.72,187.12 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='50.49,130.54 53.72,130.54 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='50.49,73.96 53.72,73.96 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='53.72,300.29 712.03,300.29 ' style='stroke-width: 0.85; stroke: #D4C9BA; stroke-linecap: butt;' />
-<polyline points='129.68,303.53 129.68,300.29 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='256.28,303.53 256.28,300.29 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='382.88,303.53 382.88,300.29 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='509.47,303.53 509.47,300.29 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='636.07,303.53 636.07,300.29 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<text x='129.68' y='316.24' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='22.25px' lengthAdjust='spacingAndGlyphs'>2021</text>
-<text x='256.28' y='316.24' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='22.25px' lengthAdjust='spacingAndGlyphs'>2022</text>
-<text x='382.88' y='316.24' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='22.25px' lengthAdjust='spacingAndGlyphs'>2023</text>
-<text x='509.47' y='316.24' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='22.25px' lengthAdjust='spacingAndGlyphs'>2024</text>
-<text x='636.07' y='316.24' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='22.25px' lengthAdjust='spacingAndGlyphs'>2025</text>
-<text x='53.72' y='45.00' style='font-size: 13.00px;fill: #4A443E; font-family: "Liberation Sans";' textLength='554.45px' lengthAdjust='spacingAndGlyphs'>Subsidio operativo por pasajero · Solo gastos de operación, excluye obras e inversión de capital</text>
-<text x='53.72' y='24.34' style='font-size: 18.00px; font-weight: bold;fill: #1A1512; font-family: "Liberation Sans";' textLength='410.25px' lengthAdjust='spacingAndGlyphs'>El Metro cuesta RD$35 por pasajero, no RD$136</text>
-<text x='712.03' y='336.46' text-anchor='end' style='font-size: 9.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='510.00px' lengthAdjust='spacingAndGlyphs'>Fuente: SIGEF (DIGEPRES) · Cálculo: gasto devengado en remuneraciones, servicios y materiales menos ingresos por taquilla</text>
-<text x='712.03' y='346.18' text-anchor='end' style='font-size: 9.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='115.50px' lengthAdjust='spacingAndGlyphs'>Elaboración: Leonardo Mena</text>
+<polyline points='57.13,299.50 57.13,63.93 ' style='stroke-width: 0.85; stroke: #D4C9BA; stroke-linecap: butt;' />
+<text x='48.06' y='303.14' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='27.38px' lengthAdjust='spacingAndGlyphs'>RD$0</text>
+<text x='48.06' y='247.06' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='33.73px' lengthAdjust='spacingAndGlyphs'>RD$40</text>
+<text x='48.06' y='190.97' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='33.73px' lengthAdjust='spacingAndGlyphs'>RD$80</text>
+<text x='48.06' y='134.88' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='40.09px' lengthAdjust='spacingAndGlyphs'>RD$120</text>
+<text x='48.06' y='78.79' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='40.09px' lengthAdjust='spacingAndGlyphs'>RD$160</text>
+<polyline points='53.89,299.50 57.13,299.50 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='53.89,243.41 57.13,243.41 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='53.89,187.32 57.13,187.32 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='53.89,131.23 57.13,131.23 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='53.89,75.15 57.13,75.15 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='57.13,299.50 712.03,299.50 ' style='stroke-width: 0.85; stroke: #D4C9BA; stroke-linecap: butt;' />
+<polyline points='132.70,302.74 132.70,299.50 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='258.64,302.74 258.64,299.50 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='384.58,302.74 384.58,299.50 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='510.52,302.74 510.52,299.50 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='636.46,302.74 636.46,299.50 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<text x='132.70' y='315.86' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='25.44px' lengthAdjust='spacingAndGlyphs'>2021</text>
+<text x='258.64' y='315.86' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='25.44px' lengthAdjust='spacingAndGlyphs'>2022</text>
+<text x='384.58' y='315.86' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='25.44px' lengthAdjust='spacingAndGlyphs'>2023</text>
+<text x='510.52' y='315.86' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='25.44px' lengthAdjust='spacingAndGlyphs'>2024</text>
+<text x='636.46' y='315.86' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='25.44px' lengthAdjust='spacingAndGlyphs'>2025</text>
+<text x='57.13' y='46.28' style='font-size: 13.00px;fill: #4A443E; font-family: "DejaVu Sans";' textLength='624.67px' lengthAdjust='spacingAndGlyphs'>Subsidio operativo por pasajero · Solo gastos de operación, excluye obras e inversión de capital</text>
+<text x='57.13' y='25.08' style='font-size: 18.00px; font-weight: bold;fill: #1A1512; font-family: "DejaVu Sans";' textLength='488.39px' lengthAdjust='spacingAndGlyphs'>El Metro cuesta RD$35 por pasajero, no RD$136</text>
+<text x='712.03' y='336.45' text-anchor='end' style='font-size: 9.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='565.08px' lengthAdjust='spacingAndGlyphs'>Fuente: SIGEF (DIGEPRES) · Cálculo: gasto devengado en remuneraciones, servicios y materiales menos ingresos por taquilla</text>
+<text x='712.03' y='346.17' text-anchor='end' style='font-size: 9.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='127.94px' lengthAdjust='spacingAndGlyphs'>Elaboración: Leonardo Mena</text>
 </g>
 </g>
 <style id="lm-chart-theme">/* svglite escribe colores inline. Adaptamos papel, texto y luminosidad de la

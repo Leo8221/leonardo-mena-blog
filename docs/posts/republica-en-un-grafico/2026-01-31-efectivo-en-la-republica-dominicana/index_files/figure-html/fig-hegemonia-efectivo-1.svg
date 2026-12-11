@@ -26,61 +26,61 @@
   </clipPath>
 </defs>
 <g clip-path='url(#cpMC4wMHw3MjAuMDB8MC4wMHw0MzIuMDA=)'>
-<rect x='0.00' y='0.000000000000057' width='720.00' height='432.00' style='stroke-width: 1.26; stroke: none; fill: #F7F7F4;' />
+<rect x='0.000000000000064' y='0.000000000000057' width='720.00' height='432.00' style='stroke-width: 1.26; stroke: none; fill: #F7F7F4;' />
 </g>
 <defs>
-  <clipPath id='cpMTgyLjUyfDcxMi4wM3w2Mi42NHwzNzIuMjk='>
-    <rect x='182.52' y='62.64' width='529.51' height='309.65' />
+  <clipPath id='cpMTk5LjcyfDcxMi4wM3w2My45M3wzNzEuNTA='>
+    <rect x='199.72' y='63.93' width='512.31' height='307.57' />
   </clipPath>
 </defs>
-<g clip-path='url(#cpMTgyLjUyfDcxMi4wM3w2Mi42NHwzNzIuMjk=)'>
-<polyline points='182.52,372.29 182.52,62.64 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
-<polyline points='314.90,372.29 314.90,62.64 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
-<polyline points='447.28,372.29 447.28,62.64 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
-<polyline points='579.65,372.29 579.65,62.64 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
-<polyline points='712.03,372.29 712.03,62.64 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
-<rect x='182.52' y='76.37' width='482.76' height='32.46' style='stroke-width: 1.26; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #C86448;' />
-<rect x='182.52' y='126.32' width='478.83' height='32.46' style='stroke-width: 1.26; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #C86448;' />
-<rect x='182.52' y='176.26' width='459.11' height='32.46' style='stroke-width: 1.26; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #C86448;' />
-<rect x='182.52' y='226.20' width='455.83' height='32.46' style='stroke-width: 1.26; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #C86448;' />
-<rect x='182.52' y='326.09' width='414.52' height='32.46' style='stroke-width: 1.26; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #C86448;' />
-<rect x='182.52' y='276.15' width='419.71' height='32.46' style='stroke-width: 1.26; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #C86448;' />
-<text x='658.03' y='97.01' text-anchor='end' style='font-size: 12.80px; font-weight: bold;fill: #FFFFFF; font-family: "Liberation Sans";' textLength='36.27px' lengthAdjust='spacingAndGlyphs'>91.2%</text>
-<text x='654.10' y='146.95' text-anchor='end' style='font-size: 12.80px; font-weight: bold;fill: #FFFFFF; font-family: "Liberation Sans";' textLength='36.27px' lengthAdjust='spacingAndGlyphs'>90.4%</text>
-<text x='634.38' y='196.90' text-anchor='end' style='font-size: 12.80px; font-weight: bold;fill: #FFFFFF; font-family: "Liberation Sans";' textLength='36.27px' lengthAdjust='spacingAndGlyphs'>86.7%</text>
-<text x='631.09' y='246.84' text-anchor='end' style='font-size: 12.80px; font-weight: bold;fill: #FFFFFF; font-family: "Liberation Sans";' textLength='36.27px' lengthAdjust='spacingAndGlyphs'>86.1%</text>
-<text x='589.79' y='346.73' text-anchor='end' style='font-size: 12.80px; font-weight: bold;fill: #FFFFFF; font-family: "Liberation Sans";' textLength='36.27px' lengthAdjust='spacingAndGlyphs'>78.3%</text>
-<text x='594.98' y='296.78' text-anchor='end' style='font-size: 12.80px; font-weight: bold;fill: #FFFFFF; font-family: "Liberation Sans";' textLength='36.27px' lengthAdjust='spacingAndGlyphs'>79.3%</text>
+<g clip-path='url(#cpMTk5LjcyfDcxMi4wM3w2My45M3wzNzEuNTA=)'>
+<polyline points='199.72,371.50 199.72,63.93 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
+<polyline points='327.80,371.50 327.80,63.93 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
+<polyline points='455.88,371.50 455.88,63.93 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
+<polyline points='583.95,371.50 583.95,63.93 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
+<polyline points='712.03,371.50 712.03,63.93 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
+<rect x='199.72' y='77.57' width='467.08' height='32.25' style='stroke-width: 1.26; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #C86448;' />
+<rect x='199.72' y='127.18' width='463.28' height='32.25' style='stroke-width: 1.26; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #C86448;' />
+<rect x='199.72' y='176.79' width='444.19' height='32.25' style='stroke-width: 1.26; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #C86448;' />
+<rect x='199.72' y='226.39' width='441.02' height='32.25' style='stroke-width: 1.26; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #C86448;' />
+<rect x='199.72' y='325.61' width='401.05' height='32.25' style='stroke-width: 1.26; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #C86448;' />
+<rect x='199.72' y='276.00' width='406.07' height='32.25' style='stroke-width: 1.26; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #C86448;' />
+<text x='657.92' y='98.36' text-anchor='end' style='font-size: 12.80px; font-weight: bold;fill: #FFFFFF; font-family: "DejaVu Sans";' textLength='44.41px' lengthAdjust='spacingAndGlyphs'>91.2%</text>
+<text x='654.12' y='147.96' text-anchor='end' style='font-size: 12.80px; font-weight: bold;fill: #FFFFFF; font-family: "DejaVu Sans";' textLength='44.41px' lengthAdjust='spacingAndGlyphs'>90.4%</text>
+<text x='635.03' y='197.57' text-anchor='end' style='font-size: 12.80px; font-weight: bold;fill: #FFFFFF; font-family: "DejaVu Sans";' textLength='44.41px' lengthAdjust='spacingAndGlyphs'>86.7%</text>
+<text x='631.86' y='247.18' text-anchor='end' style='font-size: 12.80px; font-weight: bold;fill: #FFFFFF; font-family: "DejaVu Sans";' textLength='44.41px' lengthAdjust='spacingAndGlyphs'>86.1%</text>
+<text x='591.89' y='346.40' text-anchor='end' style='font-size: 12.80px; font-weight: bold;fill: #FFFFFF; font-family: "DejaVu Sans";' textLength='44.41px' lengthAdjust='spacingAndGlyphs'>78.3%</text>
+<text x='596.91' y='296.79' text-anchor='end' style='font-size: 12.80px; font-weight: bold;fill: #FFFFFF; font-family: "DejaVu Sans";' textLength='44.41px' lengthAdjust='spacingAndGlyphs'>79.3%</text>
 </g>
 <g clip-path='url(#cpMC4wMHw3MjAuMDB8MC4wMHw0MzIuMDA=)'>
-<polyline points='182.52,372.29 182.52,62.64 ' style='stroke-width: 0.85; stroke: #D4C9BA; stroke-linecap: butt;' />
-<text x='173.45' y='345.77' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='60.58px' lengthAdjust='spacingAndGlyphs'>Combustibles</text>
-<text x='173.45' y='295.82' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='165.48px' lengthAdjust='spacingAndGlyphs'>Bienes de Alto Valor (Muebles/Joyas)</text>
-<text x='173.45' y='245.88' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='132.84px' lengthAdjust='spacingAndGlyphs'>Servicios Públicos (Luz/Agua)</text>
-<text x='173.45' y='195.93' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='70.59px' lengthAdjust='spacingAndGlyphs'>Supermercados</text>
-<text x='173.45' y='145.99' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='88.20px' lengthAdjust='spacingAndGlyphs'>Alquiler de Vivienda</text>
-<text x='173.45' y='96.05' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='141.19px' lengthAdjust='spacingAndGlyphs'>Colmados y Pequeño Comercio</text>
-<polyline points='179.28,342.32 182.52,342.32 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='179.28,292.38 182.52,292.38 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='179.28,242.44 182.52,242.44 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='179.28,192.49 182.52,192.49 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='179.28,142.55 182.52,142.55 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='179.28,92.61 182.52,92.61 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='182.52,372.29 712.03,372.29 ' style='stroke-width: 0.85; stroke: #D4C9BA; stroke-linecap: butt;' />
-<polyline points='182.52,375.53 182.52,372.29 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='314.90,375.53 314.90,372.29 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='447.28,375.53 447.28,372.29 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='579.65,375.53 579.65,372.29 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='712.03,375.53 712.03,372.29 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<text x='182.52' y='388.24' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='5.56px' lengthAdjust='spacingAndGlyphs'>0</text>
-<text x='314.90' y='388.24' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='11.12px' lengthAdjust='spacingAndGlyphs'>25</text>
-<text x='447.28' y='388.24' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='11.12px' lengthAdjust='spacingAndGlyphs'>50</text>
-<text x='579.65' y='388.24' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='11.12px' lengthAdjust='spacingAndGlyphs'>75</text>
-<text x='712.03' y='388.24' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='16.69px' lengthAdjust='spacingAndGlyphs'>100</text>
-<text x='182.52' y='45.00' style='font-size: 13.00px;fill: #4A443E; font-family: "Liberation Sans";' textLength='476.38px' lengthAdjust='spacingAndGlyphs'>Porcentaje de pagos realizados en efectivo por categoría de gasto (Total Nacional)</text>
-<text x='182.52' y='24.34' style='font-size: 18.00px; font-weight: bold;fill: #1A1512; font-family: "Liberation Sans";' textLength='439.33px' lengthAdjust='spacingAndGlyphs'>El efectivo sigue siendo el rey de las transacciones</text>
-<text x='712.03' y='408.46' text-anchor='end' style='font-size: 9.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='306.50px' lengthAdjust='spacingAndGlyphs'>Fuente: Elaboración propia con datos de la ENIEF 2023 (Banco Central RD).</text>
-<text x='712.03' y='418.18' text-anchor='end' style='font-size: 9.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='230.00px' lengthAdjust='spacingAndGlyphs'>Cifras ponderadas representativas de la población adulta.</text>
+<polyline points='199.72,371.50 199.72,63.93 ' style='stroke-width: 0.85; stroke: #D4C9BA; stroke-linecap: butt;' />
+<text x='190.66' y='345.38' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='67.92px' lengthAdjust='spacingAndGlyphs'>Combustibles</text>
+<text x='190.66' y='295.77' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='182.69px' lengthAdjust='spacingAndGlyphs'>Bienes de Alto Valor (Muebles/Joyas)</text>
+<text x='190.66' y='246.16' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='146.05px' lengthAdjust='spacingAndGlyphs'>Servicios Públicos (Luz/Agua)</text>
+<text x='190.66' y='196.56' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='78.20px' lengthAdjust='spacingAndGlyphs'>Supermercados</text>
+<text x='190.66' y='146.95' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='100.06px' lengthAdjust='spacingAndGlyphs'>Alquiler de Vivienda</text>
+<text x='190.66' y='97.34' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='155.30px' lengthAdjust='spacingAndGlyphs'>Colmados y Pequeño Comercio</text>
+<polyline points='196.49,341.73 199.72,341.73 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='196.49,292.13 199.72,292.13 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='196.49,242.52 199.72,242.52 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='196.49,192.91 199.72,192.91 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='196.49,143.30 199.72,143.30 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='196.49,93.69 199.72,93.69 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='199.72,371.50 712.03,371.50 ' style='stroke-width: 0.85; stroke: #D4C9BA; stroke-linecap: butt;' />
+<polyline points='199.72,374.74 199.72,371.50 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='327.80,374.74 327.80,371.50 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='455.88,374.74 455.88,371.50 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='583.95,374.74 583.95,371.50 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='712.03,374.74 712.03,371.50 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<text x='199.72' y='387.86' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='6.36px' lengthAdjust='spacingAndGlyphs'>0</text>
+<text x='327.80' y='387.86' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='12.72px' lengthAdjust='spacingAndGlyphs'>25</text>
+<text x='455.88' y='387.86' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='12.72px' lengthAdjust='spacingAndGlyphs'>50</text>
+<text x='583.95' y='387.86' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='12.72px' lengthAdjust='spacingAndGlyphs'>75</text>
+<text x='712.03' y='387.86' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='19.08px' lengthAdjust='spacingAndGlyphs'>100</text>
+<text x='199.72' y='46.28' style='font-size: 13.00px;fill: #4A443E; font-family: "DejaVu Sans";' textLength='535.44px' lengthAdjust='spacingAndGlyphs'>Porcentaje de pagos realizados en efectivo por categoría de gasto (Total Nacional)</text>
+<text x='199.72' y='25.08' style='font-size: 18.00px; font-weight: bold;fill: #1A1512; font-family: "DejaVu Sans";' textLength='518.55px' lengthAdjust='spacingAndGlyphs'>El efectivo sigue siendo el rey de las transacciones</text>
+<text x='712.03' y='408.45' text-anchor='end' style='font-size: 9.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='339.30px' lengthAdjust='spacingAndGlyphs'>Fuente: Elaboración propia con datos de la ENIEF 2023 (Banco Central RD).</text>
+<text x='712.03' y='418.17' text-anchor='end' style='font-size: 9.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='260.86px' lengthAdjust='spacingAndGlyphs'>Cifras ponderadas representativas de la población adulta.</text>
 </g>
 </g>
 <style id="lm-chart-theme">/* svglite escribe colores inline. Adaptamos papel, texto y luminosidad de la

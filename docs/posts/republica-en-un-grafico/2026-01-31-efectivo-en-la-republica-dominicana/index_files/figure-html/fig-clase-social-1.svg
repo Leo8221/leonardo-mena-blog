@@ -26,57 +26,57 @@
   </clipPath>
 </defs>
 <g clip-path='url(#cpMC4wMHw3MjAuMDB8MC4wMHw0MzIuMDA=)'>
-<rect x='0.00' y='0.00' width='720.00' height='432.00' style='stroke-width: 1.26; stroke: none; fill: #F7F7F4;' />
+<rect x='0.000000000000064' y='0.000000000000057' width='720.00' height='432.00' style='stroke-width: 1.26; stroke: none; fill: #F7F7F4;' />
 </g>
 <defs>
-  <clipPath id='cpMjguMTZ8NzEyLjAzfDYyLjY0fDM3MS4yMQ=='>
-    <rect x='28.16' y='62.64' width='683.87' height='308.57' />
+  <clipPath id='cpMjkuNzV8NzEyLjAzfDYzLjkzfDM3MC40Mg=='>
+    <rect x='29.75' y='63.93' width='682.28' height='306.49' />
   </clipPath>
 </defs>
-<g clip-path='url(#cpMjguMTZ8NzEyLjAzfDYyLjY0fDM3MS4yMQ==)'>
-<line x1='125.86' y1='371.21' x2='125.86' y2='115.21' style='stroke-width: 2.56; stroke: #343A40; stroke-opacity: 0.80; stroke-linecap: butt;' />
-<line x1='288.68' y1='371.21' x2='288.68' y2='141.81' style='stroke-width: 2.56; stroke: #343A40; stroke-opacity: 0.80; stroke-linecap: butt;' />
-<line x1='451.51' y1='371.21' x2='451.51' y2='181.29' style='stroke-width: 2.56; stroke: #343A40; stroke-opacity: 0.80; stroke-linecap: butt;' />
-<line x1='614.33' y1='371.21' x2='614.33' y2='214.38' style='stroke-width: 2.56; stroke: #343A40; stroke-opacity: 0.80; stroke-linecap: butt;' />
-<circle cx='125.86' cy='115.21' r='19.62' style='stroke-width: 0.84; stroke: #C86448; fill: #C86448;' />
-<circle cx='288.68' cy='141.81' r='19.62' style='stroke-width: 0.84; stroke: #C86448; fill: #C86448;' />
-<circle cx='451.51' cy='181.29' r='19.62' style='stroke-width: 0.84; stroke: #C86448; fill: #C86448;' />
-<circle cx='614.33' cy='214.38' r='19.62' style='stroke-width: 0.84; stroke: #C86448; fill: #C86448;' />
-<text x='125.86' y='120.11' text-anchor='middle' style='font-size: 14.23px; font-weight: bold;fill: #FFFFFF; font-family: "Liberation Sans";' textLength='28.45px' lengthAdjust='spacingAndGlyphs'>95%</text>
-<text x='288.68' y='146.70' text-anchor='middle' style='font-size: 14.23px; font-weight: bold;fill: #FFFFFF; font-family: "Liberation Sans";' textLength='28.45px' lengthAdjust='spacingAndGlyphs'>85%</text>
-<text x='451.51' y='186.19' text-anchor='middle' style='font-size: 14.23px; font-weight: bold;fill: #FFFFFF; font-family: "Liberation Sans";' textLength='28.45px' lengthAdjust='spacingAndGlyphs'>71%</text>
-<text x='614.33' y='219.27' text-anchor='middle' style='font-size: 14.23px; font-weight: bold;fill: #FFFFFF; font-family: "Liberation Sans";' textLength='28.45px' lengthAdjust='spacingAndGlyphs'>58%</text>
-<text x='418.94' y='100.76' text-anchor='middle' style='font-size: 10.81px; font-style: italic;fill: #4A443E; font-family: "Liberation Sans";' textLength='139.84px' lengthAdjust='spacingAndGlyphs'>Incluso el segmento más rico</text>
-<text x='418.94' y='112.44' text-anchor='middle' style='font-size: 10.81px; font-style: italic;fill: #4A443E; font-family: "Liberation Sans";' textLength='144.03px' lengthAdjust='spacingAndGlyphs'>usa efectivo mayoritariamente</text>
-<polyline points='484.07,129.72 484.24,129.70 485.25,129.55 487.38,129.23 490.38,128.79 493.67,128.30 496.81,127.85 499.71,127.45 502.42,127.13 505.01,126.88 507.22,126.71 509.78,126.57 512.29,126.49 514.68,126.46 516.91,126.47 519.03,126.50 521.17,126.54 523.42,126.61 525.83,126.73 528.34,126.90 530.53,127.10 533.08,127.38 535.56,127.71 537.92,128.06 540.13,128.44 542.22,128.81 544.31,129.20 546.53,129.64 548.88,130.14 551.34,130.72 553.46,131.27 555.93,131.96 558.33,132.69 560.60,133.43 562.72,134.15 564.71,134.86 566.72,135.59 568.83,136.38 571.08,137.26 573.40,138.23 575.41,139.12 577.73,140.20 579.98,141.31 582.10,142.40 584.07,143.47 585.93,144.49 587.79,145.53 589.75,146.65 591.81,147.89 593.95,149.23 595.79,150.43 597.91,151.88 600.03,153.40 602.23,155.06 604.57,156.88 607.09,158.86 609.69,160.92 611.99,162.75 613.57,164.00 614.25,164.53 614.33,164.60 ' style='stroke-width: 1.71; stroke: #73695F; stroke-linecap: butt;' />
-<polyline points='605.92,163.36 614.33,164.60 611.20,156.70 ' style='stroke-width: 1.71; stroke: #73695F; stroke-linecap: butt;' />
+<g clip-path='url(#cpMjkuNzV8NzEyLjAzfDYzLjkzfDM3MC40Mg==)'>
+<line x1='127.22' y1='370.42' x2='127.22' y2='116.15' style='stroke-width: 2.56; stroke: #343A40; stroke-opacity: 0.80; stroke-linecap: butt;' />
+<line x1='289.67' y1='370.42' x2='289.67' y2='142.57' style='stroke-width: 2.56; stroke: #343A40; stroke-opacity: 0.80; stroke-linecap: butt;' />
+<line x1='452.12' y1='370.42' x2='452.12' y2='181.78' style='stroke-width: 2.56; stroke: #343A40; stroke-opacity: 0.80; stroke-linecap: butt;' />
+<line x1='614.56' y1='370.42' x2='614.56' y2='214.64' style='stroke-width: 2.56; stroke: #343A40; stroke-opacity: 0.80; stroke-linecap: butt;' />
+<circle cx='127.22' cy='116.15' r='19.62' style='stroke-width: 0.84; stroke: #C86448; fill: #C86448;' />
+<circle cx='289.67' cy='142.57' r='19.62' style='stroke-width: 0.84; stroke: #C86448; fill: #C86448;' />
+<circle cx='452.12' cy='181.78' r='19.62' style='stroke-width: 0.84; stroke: #C86448; fill: #C86448;' />
+<circle cx='614.56' cy='214.64' r='19.62' style='stroke-width: 0.84; stroke: #C86448; fill: #C86448;' />
+<text x='127.22' y='121.33' text-anchor='middle' style='font-size: 14.23px; font-weight: bold;fill: #FFFFFF; font-family: "DejaVu Sans";' textLength='34.03px' lengthAdjust='spacingAndGlyphs'>95%</text>
+<text x='289.67' y='147.75' text-anchor='middle' style='font-size: 14.23px; font-weight: bold;fill: #FFFFFF; font-family: "DejaVu Sans";' textLength='34.03px' lengthAdjust='spacingAndGlyphs'>85%</text>
+<text x='452.12' y='186.97' text-anchor='middle' style='font-size: 14.23px; font-weight: bold;fill: #FFFFFF; font-family: "DejaVu Sans";' textLength='34.03px' lengthAdjust='spacingAndGlyphs'>71%</text>
+<text x='614.56' y='219.83' text-anchor='middle' style='font-size: 14.23px; font-weight: bold;fill: #FFFFFF; font-family: "DejaVu Sans";' textLength='34.03px' lengthAdjust='spacingAndGlyphs'>58%</text>
+<text x='419.63' y='102.01' text-anchor='middle' style='font-size: 10.81px; font-style: italic;fill: #4A443E; font-family: "DejaVu Sans";' textLength='158.14px' lengthAdjust='spacingAndGlyphs'>Incluso el segmento más rico</text>
+<text x='419.63' y='113.68' text-anchor='middle' style='font-size: 10.81px; font-style: italic;fill: #4A443E; font-family: "DejaVu Sans";' textLength='166.53px' lengthAdjust='spacingAndGlyphs'>usa efectivo mayoritariamente</text>
+<polyline points='484.60,130.56 484.77,130.53 485.78,130.38 487.92,130.06 490.91,129.62 494.19,129.13 497.33,128.67 500.23,128.27 502.93,127.95 505.52,127.70 507.69,127.53 510.25,127.39 512.75,127.30 515.13,127.27 517.37,127.28 519.48,127.31 521.61,127.35 523.87,127.42 526.27,127.53 528.79,127.70 530.93,127.89 533.48,128.17 535.96,128.49 538.32,128.85 540.52,129.22 542.61,129.59 544.70,129.98 546.92,130.41 549.27,130.91 551.72,131.49 553.81,132.03 556.28,132.71 558.67,133.44 560.94,134.17 563.06,134.90 565.05,135.60 567.05,136.32 569.17,137.11 571.41,137.99 573.73,138.96 575.71,139.83 578.03,140.91 580.28,142.01 582.40,143.10 584.36,144.16 586.22,145.18 588.08,146.22 590.04,147.34 592.11,148.57 594.24,149.91 596.05,151.09 598.17,152.53 600.29,154.05 602.49,155.70 604.83,157.52 607.34,159.50 609.94,161.55 612.24,163.37 613.81,164.61 614.48,165.14 614.56,165.20 ' style='stroke-width: 1.71; stroke: #73695F; stroke-linecap: butt;' />
+<polyline points='606.15,163.97 614.56,165.20 611.42,157.30 ' style='stroke-width: 1.71; stroke: #73695F; stroke-linecap: butt;' />
 </g>
 <g clip-path='url(#cpMC4wMHw3MjAuMDB8MC4wMHw0MzIuMDA=)'>
-<polyline points='28.16,371.21 28.16,62.64 ' style='stroke-width: 0.85; stroke: #D4C9BA; stroke-linecap: butt;' />
-<text x='19.10' y='374.65' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='5.56px' lengthAdjust='spacingAndGlyphs'>0</text>
-<text x='19.10' y='294.16' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='11.12px' lengthAdjust='spacingAndGlyphs'>30</text>
-<text x='19.10' y='213.66' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='11.12px' lengthAdjust='spacingAndGlyphs'>60</text>
-<text x='19.10' y='133.16' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='11.12px' lengthAdjust='spacingAndGlyphs'>90</text>
-<polyline points='24.92,371.21 28.16,371.21 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='24.92,290.71 28.16,290.71 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='24.92,210.22 28.16,210.22 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='24.92,129.72 28.16,129.72 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='28.16,371.21 712.03,371.21 ' style='stroke-width: 0.85; stroke: #D4C9BA; stroke-linecap: butt;' />
-<polyline points='125.86,374.45 125.86,371.21 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='288.68,374.45 288.68,371.21 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='451.51,374.45 451.51,371.21 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='614.33,374.45 614.33,371.21 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<text x='125.86' y='387.16' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='56.16px' lengthAdjust='spacingAndGlyphs'>Ingreso Bajo</text>
-<text x='125.86' y='397.96' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='28.62px' lengthAdjust='spacingAndGlyphs'>(&lt;10k)</text>
-<text x='288.68' y='387.16' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='78.38px' lengthAdjust='spacingAndGlyphs'>Clase Media Baja</text>
-<text x='288.68' y='397.96' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='47.80px' lengthAdjust='spacingAndGlyphs'>(10k - 21k)</text>
-<text x='451.51' y='387.16' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='55.58px' lengthAdjust='spacingAndGlyphs'>Clase Media</text>
-<text x='451.51' y='397.96' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='47.80px' lengthAdjust='spacingAndGlyphs'>(21k - 46k)</text>
-<text x='614.33' y='387.16' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='52.83px' lengthAdjust='spacingAndGlyphs'>Ingreso Alto</text>
-<text x='614.33' y='397.96' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='28.62px' lengthAdjust='spacingAndGlyphs'>(&gt;66k)</text>
-<text x='28.16' y='45.00' style='font-size: 13.00px;fill: #4A443E; font-family: "Liberation Sans";' textLength='477.83px' lengthAdjust='spacingAndGlyphs'>Porcentaje promedio de compras pagadas en efectivo según nivel socioeconómico</text>
-<text x='28.16' y='24.34' style='font-size: 18.00px; font-weight: bold;fill: #1A1512; font-family: "Liberation Sans";' textLength='470.22px' lengthAdjust='spacingAndGlyphs'>Persistencia Estructural: El ingreso no rompe el hábito</text>
-<text x='712.03' y='418.18' text-anchor='end' style='font-size: 9.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='214.84px' lengthAdjust='spacingAndGlyphs'>Fuente: ENIEF 2023 | Cálculos ponderados con srvyr.</text>
+<polyline points='29.75,370.42 29.75,63.93 ' style='stroke-width: 0.85; stroke: #D4C9BA; stroke-linecap: butt;' />
+<text x='20.69' y='374.06' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='6.36px' lengthAdjust='spacingAndGlyphs'>0</text>
+<text x='20.69' y='294.11' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='12.72px' lengthAdjust='spacingAndGlyphs'>30</text>
+<text x='20.69' y='214.16' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='12.72px' lengthAdjust='spacingAndGlyphs'>60</text>
+<text x='20.69' y='134.20' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='12.72px' lengthAdjust='spacingAndGlyphs'>90</text>
+<polyline points='26.52,370.42 29.75,370.42 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='26.52,290.46 29.75,290.46 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='26.52,210.51 29.75,210.51 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='26.52,130.56 29.75,130.56 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='29.75,370.42 712.03,370.42 ' style='stroke-width: 0.85; stroke: #D4C9BA; stroke-linecap: butt;' />
+<polyline points='127.22,373.66 127.22,370.42 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='289.67,373.66 289.67,370.42 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='452.12,373.66 452.12,370.42 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='614.56,373.66 614.56,370.42 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<text x='127.22' y='386.78' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='62.08px' lengthAdjust='spacingAndGlyphs'>Ingreso Bajo</text>
+<text x='127.22' y='397.58' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='34.70px' lengthAdjust='spacingAndGlyphs'>(&lt;10k)</text>
+<text x='289.67' y='386.78' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='85.52px' lengthAdjust='spacingAndGlyphs'>Clase Media Baja</text>
+<text x='289.67' y='397.58' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='54.80px' lengthAdjust='spacingAndGlyphs'>(10k - 21k)</text>
+<text x='452.12' y='386.78' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='60.45px' lengthAdjust='spacingAndGlyphs'>Clase Media</text>
+<text x='452.12' y='397.58' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='54.80px' lengthAdjust='spacingAndGlyphs'>(21k - 46k)</text>
+<text x='614.56' y='386.78' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='59.86px' lengthAdjust='spacingAndGlyphs'>Ingreso Alto</text>
+<text x='614.56' y='397.58' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='34.70px' lengthAdjust='spacingAndGlyphs'>(&gt;66k)</text>
+<text x='29.75' y='46.28' style='font-size: 13.00px;fill: #4A443E; font-family: "DejaVu Sans";' textLength='538.03px' lengthAdjust='spacingAndGlyphs'>Porcentaje promedio de compras pagadas en efectivo según nivel socioeconómico</text>
+<text x='29.75' y='25.08' style='font-size: 18.00px; font-weight: bold;fill: #1A1512; font-family: "DejaVu Sans";' textLength='556.25px' lengthAdjust='spacingAndGlyphs'>Persistencia Estructural: El ingreso no rompe el hábito</text>
+<text x='712.03' y='418.17' text-anchor='end' style='font-size: 9.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='237.45px' lengthAdjust='spacingAndGlyphs'>Fuente: ENIEF 2023 | Cálculos ponderados con srvyr.</text>
 </g>
 </g>
 <style id="lm-chart-theme">/* svglite escribe colores inline. Adaptamos papel, texto y luminosidad de la

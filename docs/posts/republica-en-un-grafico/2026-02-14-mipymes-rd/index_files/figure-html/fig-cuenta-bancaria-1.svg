@@ -29,40 +29,40 @@
 <rect x='0.00' y='0.00' width='576.00' height='360.00' style='stroke-width: 1.26; stroke: none; fill: #F7F7F4;' />
 </g>
 <defs>
-  <clipPath id='cpMzcuMDV8NTY4LjAzfDYyLjY0fDI5MC41Nw=='>
-    <rect x='37.05' y='62.64' width='530.98' height='227.93' />
+  <clipPath id='cpMzkuMjV8NTY4LjAzfDYzLjkzfDI4OS43OA=='>
+    <rect x='39.25' y='63.93' width='528.78' height='225.85' />
   </clipPath>
 </defs>
-<g clip-path='url(#cpMzcuMDV8NTY4LjAzfDYyLjY0fDI5MC41Nw==)'>
-<polyline points='37.05,290.57 568.03,290.57 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
-<polyline points='37.05,218.21 568.03,218.21 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
-<polyline points='37.05,145.85 568.03,145.85 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
-<polyline points='37.05,73.49 568.03,73.49 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
-<rect x='362.88' y='248.24' width='120.68' height='42.33' style='stroke-width: 0.64; stroke: #D4C9BA; stroke-linecap: butt; stroke-linejoin: miter; fill: #999999; fill-opacity: 0.90;' />
-<rect x='121.53' y='108.95' width='120.68' height='181.62' style='stroke-width: 0.64; stroke: #D4C9BA; stroke-linecap: butt; stroke-linejoin: miter; fill: #6B7554; fill-opacity: 0.90;' />
-<text x='423.22' y='242.37' text-anchor='middle' style='font-size: 17.07px; font-weight: bold;fill: #1A1512; font-family: "Liberation Sans";' textLength='47.42px' lengthAdjust='spacingAndGlyphs'>11.7%</text>
-<text x='181.86' y='103.08' text-anchor='middle' style='font-size: 17.07px; font-weight: bold;fill: #1A1512; font-family: "Liberation Sans";' textLength='48.36px' lengthAdjust='spacingAndGlyphs'>50.2%</text>
+<g clip-path='url(#cpMzkuMjV8NTY4LjAzfDYzLjkzfDI4OS43OA==)'>
+<polyline points='39.25,289.78 568.03,289.78 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
+<polyline points='39.25,218.08 568.03,218.08 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
+<polyline points='39.25,146.38 568.03,146.38 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
+<polyline points='39.25,74.68 568.03,74.68 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
+<rect x='363.73' y='247.83' width='120.18' height='41.94' style='stroke-width: 0.64; stroke: #D4C9BA; stroke-linecap: butt; stroke-linejoin: miter; fill: #999999; fill-opacity: 0.90;' />
+<rect x='123.38' y='109.82' width='120.18' height='179.96' style='stroke-width: 0.64; stroke: #D4C9BA; stroke-linecap: butt; stroke-linejoin: miter; fill: #6B7554; fill-opacity: 0.90;' />
+<text x='423.82' y='241.61' text-anchor='middle' style='font-size: 17.07px; font-weight: bold;fill: #1A1512; font-family: "DejaVu Sans";' textLength='59.20px' lengthAdjust='spacingAndGlyphs'>11.7%</text>
+<text x='183.47' y='103.59' text-anchor='middle' style='font-size: 17.07px; font-weight: bold;fill: #1A1512; font-family: "DejaVu Sans";' textLength='59.20px' lengthAdjust='spacingAndGlyphs'>50.2%</text>
 </g>
 <g clip-path='url(#cpMC4wMHw1NzYuMDB8MC4wMHwzNjAuMDA=)'>
-<polyline points='37.05,290.57 37.05,62.64 ' style='stroke-width: 0.85; stroke: #D4C9BA; stroke-linecap: butt;' />
-<text x='27.99' y='294.01' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='14.45px' lengthAdjust='spacingAndGlyphs'>0%</text>
-<text x='27.99' y='221.65' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='20.02px' lengthAdjust='spacingAndGlyphs'>20%</text>
-<text x='27.99' y='149.29' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='20.02px' lengthAdjust='spacingAndGlyphs'>40%</text>
-<text x='27.99' y='76.94' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='20.02px' lengthAdjust='spacingAndGlyphs'>60%</text>
-<polyline points='33.81,290.57 37.05,290.57 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='33.81,218.21 37.05,218.21 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='33.81,145.85 37.05,145.85 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='33.81,73.49 37.05,73.49 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='37.05,290.57 568.03,290.57 ' style='stroke-width: 0.85; stroke: #D4C9BA; stroke-linecap: butt;' />
-<polyline points='181.86,293.81 181.86,290.57 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='423.22,293.81 423.22,290.57 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<text x='181.86' y='306.52' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='92.30px' lengthAdjust='spacingAndGlyphs'>Con cuenta bancaria</text>
-<text x='423.22' y='306.52' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='88.41px' lengthAdjust='spacingAndGlyphs'>Sin cuenta bancaria</text>
-<text x='37.05' y='45.00' style='font-size: 13.00px;fill: #4A443E; font-family: "Liberation Sans";' textLength='360.75px' lengthAdjust='spacingAndGlyphs'>Probabilidad de tener crédito según inclusión financiera básica</text>
-<text x='37.05' y='24.34' style='font-size: 18.00px; font-weight: bold;fill: #1A1512; font-family: "Liberation Sans";' textLength='230.70px' lengthAdjust='spacingAndGlyphs'>El efecto 'Cuenta Bancaria'</text>
-<text x='568.03' y='326.74' text-anchor='end' style='font-size: 9.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='232.34px' lengthAdjust='spacingAndGlyphs'>Fuente: ENMIPYMES 2023 | Elaboración: Leonardo Mena</text>
-<text x='568.03' y='336.46' text-anchor='end' style='font-size: 9.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='342.50px' lengthAdjust='spacingAndGlyphs'>Nota: En un modelo logístico controlando por tamaño y formalidad, la cuenta bancaria</text>
-<text x='568.03' y='346.18' text-anchor='end' style='font-size: 9.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='295.50px' lengthAdjust='spacingAndGlyphs'>multiplica por 8 la probabilidad de acceder a crédito (OR = 8.2, p &lt; 0.001).</text>
+<polyline points='39.25,289.78 39.25,63.93 ' style='stroke-width: 0.85; stroke: #D4C9BA; stroke-linecap: butt;' />
+<text x='30.19' y='293.42' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='15.86px' lengthAdjust='spacingAndGlyphs'>0%</text>
+<text x='30.19' y='221.73' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='22.22px' lengthAdjust='spacingAndGlyphs'>20%</text>
+<text x='30.19' y='150.03' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='22.22px' lengthAdjust='spacingAndGlyphs'>40%</text>
+<text x='30.19' y='78.33' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='22.22px' lengthAdjust='spacingAndGlyphs'>60%</text>
+<polyline points='36.02,289.78 39.25,289.78 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='36.02,218.08 39.25,218.08 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='36.02,146.38 39.25,146.38 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='36.02,74.68 39.25,74.68 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='39.25,289.78 568.03,289.78 ' style='stroke-width: 0.85; stroke: #D4C9BA; stroke-linecap: butt;' />
+<polyline points='183.47,293.02 183.47,289.78 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='423.82,293.02 423.82,289.78 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<text x='183.47' y='306.14' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='103.64px' lengthAdjust='spacingAndGlyphs'>Con cuenta bancaria</text>
+<text x='423.82' y='306.14' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='99.66px' lengthAdjust='spacingAndGlyphs'>Sin cuenta bancaria</text>
+<text x='39.25' y='46.28' style='font-size: 13.00px;fill: #4A443E; font-family: "DejaVu Sans";' textLength='408.56px' lengthAdjust='spacingAndGlyphs'>Probabilidad de tener crédito según inclusión financiera básica</text>
+<text x='39.25' y='25.08' style='font-size: 18.00px; font-weight: bold;fill: #1A1512; font-family: "DejaVu Sans";' textLength='272.62px' lengthAdjust='spacingAndGlyphs'>El efecto 'Cuenta Bancaria'</text>
+<text x='568.03' y='326.73' text-anchor='end' style='font-size: 9.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='251.73px' lengthAdjust='spacingAndGlyphs'>Fuente: ENMIPYMES 2023 | Elaboración: Leonardo Mena</text>
+<text x='568.03' y='336.45' text-anchor='end' style='font-size: 9.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='390.12px' lengthAdjust='spacingAndGlyphs'>Nota: En un modelo logístico controlando por tamaño y formalidad, la cuenta bancaria</text>
+<text x='568.03' y='346.17' text-anchor='end' style='font-size: 9.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='339.83px' lengthAdjust='spacingAndGlyphs'>multiplica por 8 la probabilidad de acceder a crédito (OR = 8.2, p &lt; 0.001).</text>
 </g>
 </g>
 <style id="lm-chart-theme">/* svglite escribe colores inline. Adaptamos papel, texto y luminosidad de la

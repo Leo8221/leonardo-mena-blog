@@ -26,67 +26,67 @@
   </clipPath>
 </defs>
 <g clip-path='url(#cpMC4wMHw3MjAuMDB8MC4wMHw0MzIuMDA=)'>
-<rect x='0.00' y='0.00' width='720.00' height='432.00' style='stroke-width: 1.26; stroke: none; fill: #F7F7F4;' />
+<rect x='0.000000000000064' y='0.000000000000057' width='720.00' height='432.00' style='stroke-width: 1.26; stroke: none; fill: #F7F7F4;' />
 </g>
 <defs>
-  <clipPath id='cpMTQzLjIyfDcxMi4wM3w2Mi42NHwzMjUuNzQ='>
-    <rect x='143.22' y='62.64' width='568.81' height='263.10' />
+  <clipPath id='cpMTU5LjQwfDcxMi4wM3w2My45M3wzMjQuNDk='>
+    <rect x='159.40' y='63.93' width='552.63' height='260.56' />
   </clipPath>
 </defs>
-<g clip-path='url(#cpMTQzLjIyfDcxMi4wM3w2Mi42NHwzMjUuNzQ=)'>
-<polyline points='169.08,325.74 169.08,62.64 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
-<polyline points='312.72,325.74 312.72,62.64 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
-<polyline points='456.35,325.74 456.35,62.64 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
-<polyline points='599.99,325.74 599.99,62.64 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
-<rect x='169.08' y='71.78' width='450.30' height='25.58' style='stroke-width: 0.43; stroke: #D4C9BA; stroke-linecap: butt; stroke-linejoin: miter; fill: #C86448;' />
-<rect x='169.08' y='108.32' width='128.56' height='25.58' style='stroke-width: 0.43; stroke: #D4C9BA; stroke-linecap: butt; stroke-linejoin: miter; fill: #C86448;' />
-<rect x='169.08' y='144.86' width='119.22' height='25.58' style='stroke-width: 0.43; stroke: #D4C9BA; stroke-linecap: butt; stroke-linejoin: miter; fill: #6B7554;' />
-<rect x='169.08' y='181.40' width='91.93' height='25.58' style='stroke-width: 0.43; stroke: #D4C9BA; stroke-linecap: butt; stroke-linejoin: miter; fill: #6B7554;' />
-<rect x='169.08' y='217.94' width='71.82' height='25.58' style='stroke-width: 0.43; stroke: #D4C9BA; stroke-linecap: butt; stroke-linejoin: miter; fill: #6B7554;' />
-<rect x='169.08' y='254.48' width='38.06' height='25.58' style='stroke-width: 0.43; stroke: #D4C9BA; stroke-linecap: butt; stroke-linejoin: miter; fill: #6B7554;' />
-<rect x='169.08' y='291.03' width='30.16' height='25.58' style='stroke-width: 0.43; stroke: #D4C9BA; stroke-linecap: butt; stroke-linejoin: miter; fill: #6B7554;' />
-<text x='622.20' y='87.99' style='font-size: 9.96px; font-weight: bold;fill: #1A1512; font-family: "Liberation Sans";' textLength='28.20px' lengthAdjust='spacingAndGlyphs'>62.7%</text>
-<text x='300.45' y='124.53' style='font-size: 9.96px; font-weight: bold;fill: #1A1512; font-family: "Liberation Sans";' textLength='28.20px' lengthAdjust='spacingAndGlyphs'>17.9%</text>
-<text x='291.12' y='161.07' style='font-size: 9.96px; font-weight: bold;fill: #1A1512; font-family: "Liberation Sans";' textLength='28.20px' lengthAdjust='spacingAndGlyphs'>16.6%</text>
-<text x='263.83' y='197.61' style='font-size: 9.96px; font-weight: bold;fill: #1A1512; font-family: "Liberation Sans";' textLength='28.20px' lengthAdjust='spacingAndGlyphs'>12.8%</text>
-<text x='242.89' y='234.15' style='font-size: 9.96px; font-weight: bold;fill: #1A1512; font-family: "Liberation Sans";' textLength='19.91px' lengthAdjust='spacingAndGlyphs'>10%</text>
-<text x='209.41' y='270.70' style='font-size: 9.96px; font-weight: bold;fill: #1A1512; font-family: "Liberation Sans";' textLength='22.67px' lengthAdjust='spacingAndGlyphs'>5.3%</text>
-<text x='201.51' y='307.24' style='font-size: 9.96px; font-weight: bold;fill: #1A1512; font-family: "Liberation Sans";' textLength='22.67px' lengthAdjust='spacingAndGlyphs'>4.2%</text>
+<g clip-path='url(#cpMTU5LjQwfDcxMi4wM3w2My45M3wzMjQuNDk=)'>
+<polyline points='184.52,324.49 184.52,63.93 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
+<polyline points='324.07,324.49 324.07,63.93 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
+<polyline points='463.62,324.49 463.62,63.93 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
+<polyline points='603.18,324.49 603.18,63.93 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
+<rect x='184.52' y='72.98' width='437.50' height='25.33' style='stroke-width: 0.43; stroke: #D4C9BA; stroke-linecap: butt; stroke-linejoin: miter; fill: #C86448;' />
+<rect x='184.52' y='109.16' width='124.90' height='25.33' style='stroke-width: 0.43; stroke: #D4C9BA; stroke-linecap: butt; stroke-linejoin: miter; fill: #C86448;' />
+<rect x='184.52' y='145.35' width='115.83' height='25.33' style='stroke-width: 0.43; stroke: #D4C9BA; stroke-linecap: butt; stroke-linejoin: miter; fill: #6B7554;' />
+<rect x='184.52' y='181.54' width='89.31' height='25.33' style='stroke-width: 0.43; stroke: #D4C9BA; stroke-linecap: butt; stroke-linejoin: miter; fill: #6B7554;' />
+<rect x='184.52' y='217.73' width='69.78' height='25.33' style='stroke-width: 0.43; stroke: #D4C9BA; stroke-linecap: butt; stroke-linejoin: miter; fill: #6B7554;' />
+<rect x='184.52' y='253.92' width='36.98' height='25.33' style='stroke-width: 0.43; stroke: #D4C9BA; stroke-linecap: butt; stroke-linejoin: miter; fill: #6B7554;' />
+<rect x='184.52' y='290.11' width='29.31' height='25.33' style='stroke-width: 0.43; stroke: #D4C9BA; stroke-linecap: butt; stroke-linejoin: miter; fill: #6B7554;' />
+<text x='625.47' y='89.27' style='font-size: 9.96px; font-weight: bold;fill: #1A1512; font-family: "DejaVu Sans";' textLength='34.52px' lengthAdjust='spacingAndGlyphs'>62.7%</text>
+<text x='312.87' y='125.46' style='font-size: 9.96px; font-weight: bold;fill: #1A1512; font-family: "DejaVu Sans";' textLength='34.52px' lengthAdjust='spacingAndGlyphs'>17.9%</text>
+<text x='303.80' y='161.64' style='font-size: 9.96px; font-weight: bold;fill: #1A1512; font-family: "DejaVu Sans";' textLength='34.52px' lengthAdjust='spacingAndGlyphs'>16.6%</text>
+<text x='277.28' y='197.83' style='font-size: 9.96px; font-weight: bold;fill: #1A1512; font-family: "DejaVu Sans";' textLength='34.52px' lengthAdjust='spacingAndGlyphs'>12.8%</text>
+<text x='256.67' y='234.02' style='font-size: 9.96px; font-weight: bold;fill: #1A1512; font-family: "DejaVu Sans";' textLength='23.81px' lengthAdjust='spacingAndGlyphs'>10%</text>
+<text x='224.26' y='270.21' style='font-size: 9.96px; font-weight: bold;fill: #1A1512; font-family: "DejaVu Sans";' textLength='27.59px' lengthAdjust='spacingAndGlyphs'>5.3%</text>
+<text x='216.58' y='306.40' style='font-size: 9.96px; font-weight: bold;fill: #1A1512; font-family: "DejaVu Sans";' textLength='27.59px' lengthAdjust='spacingAndGlyphs'>4.2%</text>
 </g>
 <g clip-path='url(#cpMC4wMHw3MjAuMDB8MC4wMHw0MzIuMDA=)'>
-<polyline points='143.22,325.74 143.22,62.64 ' style='stroke-width: 0.85; stroke: #D4C9BA; stroke-linecap: butt;' />
-<text x='134.16' y='307.26' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='117.30px' lengthAdjust='spacingAndGlyphs'>Reparación de maquinaria</text>
-<text x='134.16' y='270.71' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='98.94px' lengthAdjust='spacingAndGlyphs'>Compra local / terreno</text>
-<text x='134.16' y='234.17' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='126.19px' lengthAdjust='spacingAndGlyphs'>Creación / Apertura sucursal</text>
-<text x='134.16' y='197.63' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='101.72px' lengthAdjust='spacingAndGlyphs'>Compra de maquinaria</text>
-<text x='134.16' y='161.09' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='108.39px' lengthAdjust='spacingAndGlyphs'>Ampliación / Reparación</text>
-<text x='134.16' y='124.55' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='72.86px' lengthAdjust='spacingAndGlyphs'>Pago de deudas</text>
-<text x='134.16' y='88.01' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='105.06px' lengthAdjust='spacingAndGlyphs'>Adquisición de insumos</text>
-<polyline points='139.99,303.81 143.22,303.81 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='139.99,267.27 143.22,267.27 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='139.99,230.73 143.22,230.73 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='139.99,194.19 143.22,194.19 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='139.99,157.65 143.22,157.65 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='139.99,121.11 143.22,121.11 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='139.99,84.56 143.22,84.56 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='143.22,325.74 712.03,325.74 ' style='stroke-width: 0.85; stroke: #D4C9BA; stroke-linecap: butt;' />
-<polyline points='169.08,328.98 169.08,325.74 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='312.72,328.98 312.72,325.74 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='456.35,328.98 456.35,325.74 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='599.99,328.98 599.99,325.74 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<text x='169.08' y='341.69' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='5.56px' lengthAdjust='spacingAndGlyphs'>0</text>
-<text x='312.72' y='341.69' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='11.12px' lengthAdjust='spacingAndGlyphs'>20</text>
-<text x='456.35' y='341.69' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='11.12px' lengthAdjust='spacingAndGlyphs'>40</text>
-<text x='599.99' y='341.69' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='11.12px' lengthAdjust='spacingAndGlyphs'>60</text>
-<text x='427.63' y='354.57' text-anchor='middle' style='font-size: 11.00px;fill: #4A443E; font-family: "Liberation Sans";' textLength='133.38px' lengthAdjust='spacingAndGlyphs'>% de empresas con crédito</text>
-<text x='149.70' y='388.36' style='font-size: 10.00px;fill: #4A443E; font-family: "Liberation Sans";' textLength='60.23px' lengthAdjust='spacingAndGlyphs'>Tipo de gasto</text>
-<rect x='216.69' y='376.56' width='16.71' height='16.71' style='stroke-width: 0.43; stroke: #D4C9BA; stroke-linecap: butt; stroke-linejoin: miter; fill: #6B7554;' />
-<rect x='283.42' y='376.56' width='16.71' height='16.71' style='stroke-width: 0.43; stroke: #D4C9BA; stroke-linecap: butt; stroke-linejoin: miter; fill: #C86448;' />
-<text x='240.17' y='388.01' style='font-size: 9.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='36.50px' lengthAdjust='spacingAndGlyphs'>Inversión</text>
-<text x='306.90' y='388.01' style='font-size: 9.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='56.50px' lengthAdjust='spacingAndGlyphs'>Supervivencia</text>
-<text x='143.22' y='45.00' style='font-size: 13.00px;fill: #4A443E; font-family: "Liberation Sans";' textLength='316.58px' lengthAdjust='spacingAndGlyphs'>Destino principal de los fondos prestados en MiPyMES</text>
-<text x='143.22' y='24.34' style='font-size: 18.00px; font-weight: bold;fill: #1A1512; font-family: "Liberation Sans";' textLength='257.19px' lengthAdjust='spacingAndGlyphs'>La trampa de la supervivencia</text>
-<text x='712.03' y='418.18' text-anchor='end' style='font-size: 9.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='365.94px' lengthAdjust='spacingAndGlyphs'>Fuente: ENMIPYMES 2023 | n = 4,290 empresas con crédito | Elaboración: Leonardo Mena</text>
+<polyline points='159.40,324.49 159.40,63.93 ' style='stroke-width: 0.85; stroke: #D4C9BA; stroke-linecap: butt;' />
+<text x='150.33' y='306.42' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='131.77px' lengthAdjust='spacingAndGlyphs'>Reparación de maquinaria</text>
+<text x='150.33' y='270.23' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='112.16px' lengthAdjust='spacingAndGlyphs'>Compra local / terreno</text>
+<text x='150.33' y='234.04' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='142.36px' lengthAdjust='spacingAndGlyphs'>Creación / Apertura sucursal</text>
+<text x='150.33' y='197.85' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='115.08px' lengthAdjust='spacingAndGlyphs'>Compra de maquinaria</text>
+<text x='150.33' y='161.67' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='121.19px' lengthAdjust='spacingAndGlyphs'>Ampliación / Reparación</text>
+<text x='150.33' y='125.48' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='79.53px' lengthAdjust='spacingAndGlyphs'>Pago de deudas</text>
+<text x='150.33' y='89.29' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='117.80px' lengthAdjust='spacingAndGlyphs'>Adquisición de insumos</text>
+<polyline points='156.16,302.77 159.40,302.77 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='156.16,266.59 159.40,266.59 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='156.16,230.40 159.40,230.40 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='156.16,194.21 159.40,194.21 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='156.16,158.02 159.40,158.02 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='156.16,121.83 159.40,121.83 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='156.16,85.64 159.40,85.64 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='159.40,324.49 712.03,324.49 ' style='stroke-width: 0.85; stroke: #D4C9BA; stroke-linecap: butt;' />
+<polyline points='184.52,327.72 184.52,324.49 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='324.07,327.72 324.07,324.49 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='463.62,327.72 463.62,324.49 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='603.18,327.72 603.18,324.49 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<text x='184.52' y='340.85' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='6.36px' lengthAdjust='spacingAndGlyphs'>0</text>
+<text x='324.07' y='340.85' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='12.72px' lengthAdjust='spacingAndGlyphs'>20</text>
+<text x='463.62' y='340.85' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='12.72px' lengthAdjust='spacingAndGlyphs'>40</text>
+<text x='603.18' y='340.85' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='12.72px' lengthAdjust='spacingAndGlyphs'>60</text>
+<text x='435.71' y='354.19' text-anchor='middle' style='font-size: 11.00px;fill: #4A443E; font-family: "DejaVu Sans";' textLength='149.86px' lengthAdjust='spacingAndGlyphs'>% de empresas con crédito</text>
+<text x='165.87' y='388.19' style='font-size: 10.00px;fill: #4A443E; font-family: "DejaVu Sans";' textLength='67.61px' lengthAdjust='spacingAndGlyphs'>Tipo de gasto</text>
+<rect x='240.24' y='376.19' width='16.71' height='16.71' style='stroke-width: 0.43; stroke: #D4C9BA; stroke-linecap: butt; stroke-linejoin: miter; fill: #6B7554;' />
+<rect x='311.78' y='376.19' width='16.71' height='16.71' style='stroke-width: 0.43; stroke: #D4C9BA; stroke-linecap: butt; stroke-linejoin: miter; fill: #C86448;' />
+<text x='263.71' y='387.82' style='font-size: 9.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='41.31px' lengthAdjust='spacingAndGlyphs'>Inversión</text>
+<text x='335.26' y='387.82' style='font-size: 9.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='63.73px' lengthAdjust='spacingAndGlyphs'>Supervivencia</text>
+<text x='159.40' y='46.28' style='font-size: 13.00px;fill: #4A443E; font-family: "DejaVu Sans";' textLength='351.27px' lengthAdjust='spacingAndGlyphs'>Destino principal de los fondos prestados en MiPyMES</text>
+<text x='159.40' y='25.08' style='font-size: 18.00px; font-weight: bold;fill: #1A1512; font-family: "DejaVu Sans";' textLength='306.62px' lengthAdjust='spacingAndGlyphs'>La trampa de la supervivencia</text>
+<text x='712.03' y='418.17' text-anchor='end' style='font-size: 9.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='405.09px' lengthAdjust='spacingAndGlyphs'>Fuente: ENMIPYMES 2023 | n = 4,290 empresas con crédito | Elaboración: Leonardo Mena</text>
 </g>
 </g>
 <style id="lm-chart-theme">/* svglite escribe colores inline. Adaptamos papel, texto y luminosidad de la

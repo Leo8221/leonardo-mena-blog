@@ -29,103 +29,103 @@
 <rect x='0.000000000000064' y='-0.00000000000011' width='792.00' height='432.00' style='stroke-width: 1.26; stroke: none; fill: #F7F7F4;' />
 </g>
 <defs>
-  <clipPath id='cpMTA4LjIxfDc4NC4wM3wxMTkuODZ8MzU5LjIw'>
-    <rect x='108.21' y='119.86' width='675.82' height='239.34' />
+  <clipPath id='cpMTE4LjAyfDc4NC4wM3wxMjEuMTV8MzU3Ljk1'>
+    <rect x='118.02' y='121.15' width='666.01' height='236.80' />
   </clipPath>
 </defs>
-<g clip-path='url(#cpMTA4LjIxfDc4NC4wM3wxMTkuODZ8MzU5LjIw)'>
-<polyline points='108.21,346.38 784.03,346.38 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
-<polyline points='108.21,325.01 784.03,325.01 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
-<polyline points='108.21,303.64 784.03,303.64 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
-<polyline points='108.21,282.27 784.03,282.27 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
-<polyline points='108.21,260.90 784.03,260.90 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
-<polyline points='108.21,239.53 784.03,239.53 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
-<polyline points='108.21,218.16 784.03,218.16 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
-<polyline points='108.21,196.79 784.03,196.79 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
-<polyline points='108.21,175.42 784.03,175.42 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
-<polyline points='108.21,154.05 784.03,154.05 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
-<polyline points='108.21,132.68 784.03,132.68 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
-<rect x='138.93' y='122.00' width='614.38' height='85.48' style='stroke-width: 1.26; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #C86448; fill-opacity: 0.15;' />
-<rect x='138.93' y='207.48' width='614.38' height='64.11' style='stroke-width: 1.26; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #D4C9BA; fill-opacity: 0.25;' />
-<rect x='138.93' y='271.59' width='614.38' height='85.48' style='stroke-width: 1.26; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #7A9EB5; fill-opacity: 0.15;' />
-<text x='742.34' y='131.34' text-anchor='end' style='font-size: 8.54px; font-style: italic;fill: #C86448; font-family: "Liberation Sans";' textLength='68.80px' lengthAdjust='spacingAndGlyphs'>Dominio femenino</text>
-<text x='742.34' y='242.47' text-anchor='end' style='font-size: 8.54px; font-style: italic;fill: #4A443E; font-family: "Liberation Sans";' textLength='59.31px' lengthAdjust='spacingAndGlyphs'>Paridad relativa</text>
-<text x='742.34' y='353.59' text-anchor='end' style='font-size: 8.54px; font-style: italic;fill: #7A9EB5; font-family: "Liberation Sans";' textLength='72.09px' lengthAdjust='spacingAndGlyphs'>Dominio masculino</text>
-<line x1='421.98' y1='132.68' x2='729.17' y2='132.68' style='stroke-width: 3.20; stroke: #D4C9BA; stroke-linecap: butt;' />
-<line x1='610.69' y1='218.16' x2='639.21' y2='218.16' style='stroke-width: 3.20; stroke: #D4C9BA; stroke-linecap: butt;' />
-<line x1='408.82' y1='282.27' x2='307.88' y2='282.27' style='stroke-width: 3.20; stroke: #D4C9BA; stroke-linecap: butt;' />
-<line x1='182.81' y1='154.05' x2='340.80' y2='154.05' style='stroke-width: 3.20; stroke: #D4C9BA; stroke-linecap: butt;' />
-<line x1='386.87' y1='346.38' x2='174.03' y2='346.38' style='stroke-width: 3.20; stroke: #D4C9BA; stroke-linecap: butt;' />
-<line x1='360.54' y1='325.01' x2='189.39' y2='325.01' style='stroke-width: 3.20; stroke: #D4C9BA; stroke-linecap: butt;' />
-<line x1='310.08' y1='303.64' x2='187.20' y2='303.64' style='stroke-width: 3.20; stroke: #D4C9BA; stroke-linecap: butt;' />
-<line x1='299.11' y1='239.53' x2='299.11' y2='239.53' style='stroke-width: 3.20; stroke: #D4C9BA; stroke-linecap: butt;' />
-<line x1='242.06' y1='196.79' x2='290.33' y2='196.79' style='stroke-width: 3.20; stroke: #D4C9BA; stroke-linecap: butt;' />
-<line x1='160.87' y1='175.42' x2='285.94' y2='175.42' style='stroke-width: 3.20; stroke: #D4C9BA; stroke-linecap: butt;' />
-<line x1='217.92' y1='260.90' x2='149.90' y2='260.90' style='stroke-width: 3.20; stroke: #D4C9BA; stroke-linecap: butt;' />
-<circle cx='421.98' cy='132.68' r='5.22' style='stroke-width: 0.84; stroke: #7A9EB5; fill: #7A9EB5;' />
-<circle cx='729.17' cy='132.68' r='5.22' style='stroke-width: 0.84; stroke: #C86448; fill: #C86448;' />
-<circle cx='610.69' cy='218.16' r='5.22' style='stroke-width: 0.84; stroke: #7A9EB5; fill: #7A9EB5;' />
-<circle cx='639.21' cy='218.16' r='5.22' style='stroke-width: 0.84; stroke: #C86448; fill: #C86448;' />
-<circle cx='408.82' cy='282.27' r='5.22' style='stroke-width: 0.84; stroke: #7A9EB5; fill: #7A9EB5;' />
-<circle cx='307.88' cy='282.27' r='5.22' style='stroke-width: 0.84; stroke: #C86448; fill: #C86448;' />
-<circle cx='182.81' cy='154.05' r='5.22' style='stroke-width: 0.84; stroke: #7A9EB5; fill: #7A9EB5;' />
-<circle cx='340.80' cy='154.05' r='5.22' style='stroke-width: 0.84; stroke: #C86448; fill: #C86448;' />
-<circle cx='386.87' cy='346.38' r='5.22' style='stroke-width: 0.84; stroke: #7A9EB5; fill: #7A9EB5;' />
-<circle cx='174.03' cy='346.38' r='5.22' style='stroke-width: 0.84; stroke: #C86448; fill: #C86448;' />
-<circle cx='360.54' cy='325.01' r='5.22' style='stroke-width: 0.84; stroke: #7A9EB5; fill: #7A9EB5;' />
-<circle cx='189.39' cy='325.01' r='5.22' style='stroke-width: 0.84; stroke: #C86448; fill: #C86448;' />
-<circle cx='310.08' cy='303.64' r='5.22' style='stroke-width: 0.84; stroke: #7A9EB5; fill: #7A9EB5;' />
-<circle cx='187.20' cy='303.64' r='5.22' style='stroke-width: 0.84; stroke: #C86448; fill: #C86448;' />
-<circle cx='299.11' cy='239.53' r='5.22' style='stroke-width: 0.84; stroke: #7A9EB5; fill: #7A9EB5;' />
-<circle cx='299.11' cy='239.53' r='5.22' style='stroke-width: 0.84; stroke: #C86448; fill: #C86448;' />
-<circle cx='242.06' cy='196.79' r='5.22' style='stroke-width: 0.84; stroke: #7A9EB5; fill: #7A9EB5;' />
-<circle cx='290.33' cy='196.79' r='5.22' style='stroke-width: 0.84; stroke: #C86448; fill: #C86448;' />
-<circle cx='160.87' cy='175.42' r='5.22' style='stroke-width: 0.84; stroke: #7A9EB5; fill: #7A9EB5;' />
-<circle cx='285.94' cy='175.42' r='5.22' style='stroke-width: 0.84; stroke: #C86448; fill: #C86448;' />
-<circle cx='217.92' cy='260.90' r='5.22' style='stroke-width: 0.84; stroke: #7A9EB5; fill: #7A9EB5;' />
-<circle cx='149.90' cy='260.90' r='5.22' style='stroke-width: 0.84; stroke: #C86448; fill: #C86448;' />
+<g clip-path='url(#cpMTE4LjAyfDc4NC4wM3wxMjEuMTV8MzU3Ljk1)'>
+<polyline points='118.02,345.26 784.03,345.26 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
+<polyline points='118.02,324.12 784.03,324.12 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
+<polyline points='118.02,302.98 784.03,302.98 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
+<polyline points='118.02,281.84 784.03,281.84 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
+<polyline points='118.02,260.69 784.03,260.69 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
+<polyline points='118.02,239.55 784.03,239.55 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
+<polyline points='118.02,218.41 784.03,218.41 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
+<polyline points='118.02,197.27 784.03,197.27 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
+<polyline points='118.02,176.12 784.03,176.12 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
+<polyline points='118.02,154.98 784.03,154.98 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
+<polyline points='118.02,133.84 784.03,133.84 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
+<rect x='148.29' y='123.27' width='605.46' height='84.57' style='stroke-width: 1.26; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #C86448; fill-opacity: 0.15;' />
+<rect x='148.29' y='207.84' width='605.46' height='63.43' style='stroke-width: 1.26; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #D4C9BA; fill-opacity: 0.25;' />
+<rect x='148.29' y='271.26' width='605.46' height='84.57' style='stroke-width: 1.26; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #7A9EB5; fill-opacity: 0.15;' />
+<text x='742.94' y='132.72' text-anchor='end' style='font-size: 8.54px; font-style: italic;fill: #C86448; font-family: "DejaVu Sans";' textLength='78.41px' lengthAdjust='spacingAndGlyphs'>Dominio femenino</text>
+<text x='742.94' y='242.66' text-anchor='end' style='font-size: 8.54px; font-style: italic;fill: #4A443E; font-family: "DejaVu Sans";' textLength='67.41px' lengthAdjust='spacingAndGlyphs'>Paridad relativa</text>
+<text x='742.94' y='352.60' text-anchor='end' style='font-size: 8.54px; font-style: italic;fill: #7A9EB5; font-family: "DejaVu Sans";' textLength='81.64px' lengthAdjust='spacingAndGlyphs'>Dominio masculino</text>
+<line x1='427.24' y1='133.84' x2='729.97' y2='133.84' style='stroke-width: 3.20; stroke: #D4C9BA; stroke-linecap: butt;' />
+<line x1='613.20' y1='218.41' x2='641.31' y2='218.41' style='stroke-width: 3.20; stroke: #D4C9BA; stroke-linecap: butt;' />
+<line x1='414.26' y1='281.84' x2='314.80' y2='281.84' style='stroke-width: 3.20; stroke: #D4C9BA; stroke-linecap: butt;' />
+<line x1='191.54' y1='154.98' x2='347.23' y2='154.98' style='stroke-width: 3.20; stroke: #D4C9BA; stroke-linecap: butt;' />
+<line x1='392.64' y1='345.26' x2='182.89' y2='345.26' style='stroke-width: 3.20; stroke: #D4C9BA; stroke-linecap: butt;' />
+<line x1='366.69' y1='324.12' x2='198.03' y2='324.12' style='stroke-width: 3.20; stroke: #D4C9BA; stroke-linecap: butt;' />
+<line x1='316.96' y1='302.98' x2='195.87' y2='302.98' style='stroke-width: 3.20; stroke: #D4C9BA; stroke-linecap: butt;' />
+<line x1='306.15' y1='239.55' x2='306.15' y2='239.55' style='stroke-width: 3.20; stroke: #D4C9BA; stroke-linecap: butt;' />
+<line x1='249.92' y1='197.27' x2='297.50' y2='197.27' style='stroke-width: 3.20; stroke: #D4C9BA; stroke-linecap: butt;' />
+<line x1='169.92' y1='176.12' x2='293.17' y2='176.12' style='stroke-width: 3.20; stroke: #D4C9BA; stroke-linecap: butt;' />
+<line x1='226.14' y1='260.69' x2='159.11' y2='260.69' style='stroke-width: 3.20; stroke: #D4C9BA; stroke-linecap: butt;' />
+<circle cx='427.24' cy='133.84' r='5.22' style='stroke-width: 0.84; stroke: #7A9EB5; fill: #7A9EB5;' />
+<circle cx='729.97' cy='133.84' r='5.22' style='stroke-width: 0.84; stroke: #C86448; fill: #C86448;' />
+<circle cx='613.20' cy='218.41' r='5.22' style='stroke-width: 0.84; stroke: #7A9EB5; fill: #7A9EB5;' />
+<circle cx='641.31' cy='218.41' r='5.22' style='stroke-width: 0.84; stroke: #C86448; fill: #C86448;' />
+<circle cx='414.26' cy='281.84' r='5.22' style='stroke-width: 0.84; stroke: #7A9EB5; fill: #7A9EB5;' />
+<circle cx='314.80' cy='281.84' r='5.22' style='stroke-width: 0.84; stroke: #C86448; fill: #C86448;' />
+<circle cx='191.54' cy='154.98' r='5.22' style='stroke-width: 0.84; stroke: #7A9EB5; fill: #7A9EB5;' />
+<circle cx='347.23' cy='154.98' r='5.22' style='stroke-width: 0.84; stroke: #C86448; fill: #C86448;' />
+<circle cx='392.64' cy='345.26' r='5.22' style='stroke-width: 0.84; stroke: #7A9EB5; fill: #7A9EB5;' />
+<circle cx='182.89' cy='345.26' r='5.22' style='stroke-width: 0.84; stroke: #C86448; fill: #C86448;' />
+<circle cx='366.69' cy='324.12' r='5.22' style='stroke-width: 0.84; stroke: #7A9EB5; fill: #7A9EB5;' />
+<circle cx='198.03' cy='324.12' r='5.22' style='stroke-width: 0.84; stroke: #C86448; fill: #C86448;' />
+<circle cx='316.96' cy='302.98' r='5.22' style='stroke-width: 0.84; stroke: #7A9EB5; fill: #7A9EB5;' />
+<circle cx='195.87' cy='302.98' r='5.22' style='stroke-width: 0.84; stroke: #C86448; fill: #C86448;' />
+<circle cx='306.15' cy='239.55' r='5.22' style='stroke-width: 0.84; stroke: #7A9EB5; fill: #7A9EB5;' />
+<circle cx='306.15' cy='239.55' r='5.22' style='stroke-width: 0.84; stroke: #C86448; fill: #C86448;' />
+<circle cx='249.92' cy='197.27' r='5.22' style='stroke-width: 0.84; stroke: #7A9EB5; fill: #7A9EB5;' />
+<circle cx='297.50' cy='197.27' r='5.22' style='stroke-width: 0.84; stroke: #C86448; fill: #C86448;' />
+<circle cx='169.92' cy='176.12' r='5.22' style='stroke-width: 0.84; stroke: #7A9EB5; fill: #7A9EB5;' />
+<circle cx='293.17' cy='176.12' r='5.22' style='stroke-width: 0.84; stroke: #C86448; fill: #C86448;' />
+<circle cx='226.14' cy='260.69' r='5.22' style='stroke-width: 0.84; stroke: #7A9EB5; fill: #7A9EB5;' />
+<circle cx='159.11' cy='260.69' r='5.22' style='stroke-width: 0.84; stroke: #C86448; fill: #C86448;' />
 </g>
 <g clip-path='url(#cpMC4wMHw3OTIuMDB8MC4wMHw0MzIuMDA=)'>
-<polyline points='108.21,359.20 108.21,119.86 ' style='stroke-width: 0.85; stroke: #D4C9BA; stroke-linecap: butt;' />
-<text x='99.14' y='349.82' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='44.48px' lengthAdjust='spacingAndGlyphs'>Ingeniería</text>
-<text x='99.14' y='328.45' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='68.36px' lengthAdjust='spacingAndGlyphs'>Informática/TIC</text>
-<text x='99.14' y='307.08' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='75.58px' lengthAdjust='spacingAndGlyphs'>Arquitectura/Civil</text>
-<text x='99.14' y='285.71' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='37.80px' lengthAdjust='spacingAndGlyphs'>Derecho</text>
-<text x='99.14' y='264.34' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='82.27px' lengthAdjust='spacingAndGlyphs'>Ciencias Agrícolas</text>
-<text x='99.14' y='242.97' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='88.38px' lengthAdjust='spacingAndGlyphs'>Negocios/Marketing</text>
-<text x='99.14' y='221.60' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='65.58px' lengthAdjust='spacingAndGlyphs'>Administración</text>
-<text x='99.14' y='200.23' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='40.02px' lengthAdjust='spacingAndGlyphs'>Medicina</text>
-<text x='99.14' y='178.87' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='77.83px' lengthAdjust='spacingAndGlyphs'>Enfermería/Salud</text>
-<text x='99.14' y='157.50' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='76.16px' lengthAdjust='spacingAndGlyphs'>Psicología/Social</text>
-<text x='99.14' y='136.13' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='91.17px' lengthAdjust='spacingAndGlyphs'>Educación/Docencia</text>
-<polyline points='104.97,346.38 108.21,346.38 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='104.97,325.01 108.21,325.01 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='104.97,303.64 108.21,303.64 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='104.97,282.27 108.21,282.27 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='104.97,260.90 108.21,260.90 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='104.97,239.53 108.21,239.53 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='104.97,218.16 108.21,218.16 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='104.97,196.79 108.21,196.79 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='104.97,175.42 108.21,175.42 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='104.97,154.05 108.21,154.05 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='104.97,132.68 108.21,132.68 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='108.21,359.20 784.03,359.20 ' style='stroke-width: 0.85; stroke: #D4C9BA; stroke-linecap: butt;' />
-<polyline points='138.93,362.44 138.93,359.20 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='358.35,362.44 358.35,359.20 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='577.77,362.44 577.77,359.20 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<text x='138.93' y='375.15' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='14.45px' lengthAdjust='spacingAndGlyphs'>0%</text>
-<text x='358.35' y='375.15' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='20.02px' lengthAdjust='spacingAndGlyphs'>10%</text>
-<text x='577.77' y='375.15' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='20.02px' lengthAdjust='spacingAndGlyphs'>20%</text>
-<text x='446.12' y='388.03' text-anchor='middle' style='font-size: 11.00px;fill: #4A443E; font-family: "Liberation Sans";' textLength='184.25px' lengthAdjust='spacingAndGlyphs'>% del total de graduados de ese sexo</text>
-<circle cx='123.32' cy='91.80' r='5.22' style='stroke-width: 0.84; stroke: #7A9EB5; fill: #7A9EB5;' />
-<circle cx='185.56' cy='91.80' r='5.22' style='stroke-width: 0.84; stroke: #C86448; fill: #C86448;' />
-<text x='138.44' y='94.89' style='font-size: 9.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='32.00px' lengthAdjust='spacingAndGlyphs'>Hombre</text>
-<text x='200.67' y='94.89' style='font-size: 9.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='22.50px' lengthAdjust='spacingAndGlyphs'>Mujer</text>
-<text x='108.21' y='45.00' style='font-size: 13.00px;fill: #4A443E; font-family: "Liberation Sans";' textLength='412.02px' lengthAdjust='spacingAndGlyphs'>% de graduados universitarios en cada campo · Por sexo · Censo 2022</text>
-<text x='108.21' y='59.04' style='font-size: 13.00px;fill: #4A443E; font-family: "Liberation Sans";' textLength='456.09px' lengthAdjust='spacingAndGlyphs'>Las mujeres dominan educación y salud; los hombres, ingeniería e informática.</text>
-<text x='108.21' y='24.34' style='font-size: 18.00px; font-weight: bold;fill: #1A1512; font-family: "Liberation Sans";' textLength='466.28px' lengthAdjust='spacingAndGlyphs'>La brecha ya no es solo si estudian, sino qué estudian</text>
-<text x='784.03' y='408.46' text-anchor='end' style='font-size: 9.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='365.34px' lengthAdjust='spacingAndGlyphs'>Fuente: Censo Nacional de Población y Vivienda 2022, ONE · Elaboración: Leonardo Mena</text>
-<text x='784.03' y='418.18' text-anchor='end' style='font-size: 9.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='151.50px' lengthAdjust='spacingAndGlyphs'>leo8221.github.io/leonardo-mena-blog</text>
+<polyline points='118.02,357.95 118.02,121.15 ' style='stroke-width: 0.85; stroke: #D4C9BA; stroke-linecap: butt;' />
+<text x='108.95' y='348.91' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='50.09px' lengthAdjust='spacingAndGlyphs'>Ingeniería</text>
+<text x='108.95' y='327.77' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='76.48px' lengthAdjust='spacingAndGlyphs'>Informática/TIC</text>
+<text x='108.95' y='306.63' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='86.95px' lengthAdjust='spacingAndGlyphs'>Arquitectura/Civil</text>
+<text x='108.95' y='285.48' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='41.88px' lengthAdjust='spacingAndGlyphs'>Derecho</text>
+<text x='108.95' y='264.34' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='90.86px' lengthAdjust='spacingAndGlyphs'>Ciencias Agrícolas</text>
+<text x='108.95' y='243.20' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='98.94px' lengthAdjust='spacingAndGlyphs'>Negocios/Marketing</text>
+<text x='108.95' y='222.05' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='74.77px' lengthAdjust='spacingAndGlyphs'>Administración</text>
+<text x='108.95' y='200.91' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='44.66px' lengthAdjust='spacingAndGlyphs'>Medicina</text>
+<text x='108.95' y='179.77' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='86.48px' lengthAdjust='spacingAndGlyphs'>Enfermería/Salud</text>
+<text x='108.95' y='158.63' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='82.66px' lengthAdjust='spacingAndGlyphs'>Psicología/Social</text>
+<text x='108.95' y='137.48' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='100.98px' lengthAdjust='spacingAndGlyphs'>Educación/Docencia</text>
+<polyline points='114.78,345.26 118.02,345.26 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='114.78,324.12 118.02,324.12 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='114.78,302.98 118.02,302.98 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='114.78,281.84 118.02,281.84 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='114.78,260.69 118.02,260.69 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='114.78,239.55 118.02,239.55 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='114.78,218.41 118.02,218.41 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='114.78,197.27 118.02,197.27 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='114.78,176.12 118.02,176.12 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='114.78,154.98 118.02,154.98 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='114.78,133.84 118.02,133.84 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='118.02,357.95 784.03,357.95 ' style='stroke-width: 0.85; stroke: #D4C9BA; stroke-linecap: butt;' />
+<polyline points='148.29,361.19 148.29,357.95 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='364.53,361.19 364.53,357.95 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='580.77,361.19 580.77,357.95 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<text x='148.29' y='374.31' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='15.86px' lengthAdjust='spacingAndGlyphs'>0%</text>
+<text x='364.53' y='374.31' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='22.22px' lengthAdjust='spacingAndGlyphs'>10%</text>
+<text x='580.77' y='374.31' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='22.22px' lengthAdjust='spacingAndGlyphs'>20%</text>
+<text x='451.03' y='387.65' text-anchor='middle' style='font-size: 11.00px;fill: #4A443E; font-family: "DejaVu Sans";' textLength='207.28px' lengthAdjust='spacingAndGlyphs'>% del total de graduados de ese sexo</text>
+<circle cx='133.14' cy='93.08' r='5.22' style='stroke-width: 0.84; stroke: #7A9EB5; fill: #7A9EB5;' />
+<circle cx='199.15' cy='93.08' r='5.22' style='stroke-width: 0.84; stroke: #C86448; fill: #C86448;' />
+<text x='148.25' y='96.36' style='font-size: 9.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='35.78px' lengthAdjust='spacingAndGlyphs'>Hombre</text>
+<text x='214.26' y='96.36' style='font-size: 9.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='25.20px' lengthAdjust='spacingAndGlyphs'>Mujer</text>
+<text x='118.02' y='46.28' style='font-size: 13.00px;fill: #4A443E; font-family: "DejaVu Sans";' textLength='458.62px' lengthAdjust='spacingAndGlyphs'>% de graduados universitarios en cada campo · Por sexo · Censo 2022</text>
+<text x='118.02' y='60.32' style='font-size: 13.00px;fill: #4A443E; font-family: "DejaVu Sans";' textLength='516.17px' lengthAdjust='spacingAndGlyphs'>Las mujeres dominan educación y salud; los hombres, ingeniería e informática.</text>
+<text x='118.02' y='25.08' style='font-size: 18.00px; font-weight: bold;fill: #1A1512; font-family: "DejaVu Sans";' textLength='549.86px' lengthAdjust='spacingAndGlyphs'>La brecha ya no es solo si estudian, sino qué estudian</text>
+<text x='784.03' y='408.45' text-anchor='end' style='font-size: 9.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='403.28px' lengthAdjust='spacingAndGlyphs'>Fuente: Censo Nacional de Población y Vivienda 2022, ONE · Elaboración: Leonardo Mena</text>
+<text x='784.03' y='418.17' text-anchor='end' style='font-size: 9.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='173.17px' lengthAdjust='spacingAndGlyphs'>leo8221.github.io/leonardo-mena-blog</text>
 </g>
 </g>
 <style id="lm-chart-theme">/* svglite escribe colores inline. Adaptamos papel, texto y luminosidad de la

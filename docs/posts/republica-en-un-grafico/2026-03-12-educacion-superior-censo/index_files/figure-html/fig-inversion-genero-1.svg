@@ -29,73 +29,73 @@
 <rect x='0.00' y='-0.00000000000011' width='720.00' height='432.00' style='stroke-width: 1.26; stroke: none; fill: #F7F7F4;' />
 </g>
 <defs>
-  <clipPath id='cpMzcuMDV8NzEyLjAzfDExOS44NnwzNTkuMjA='>
-    <rect x='37.05' y='119.86' width='674.98' height='239.34' />
+  <clipPath id='cpMzkuMjV8NzEyLjAzfDEyMS4xNXwzNTcuOTU='>
+    <rect x='39.25' y='121.15' width='672.78' height='236.80' />
   </clipPath>
 </defs>
-<g clip-path='url(#cpMzcuMDV8NzEyLjAzfDExOS44NnwzNTkuMjA=)'>
-<polyline points='37.05,348.32 712.03,348.32 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
-<polyline points='37.05,306.48 712.03,306.48 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
-<polyline points='37.05,264.64 712.03,264.64 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
-<polyline points='37.05,222.80 712.03,222.80 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
-<polyline points='37.05,180.95 712.03,180.95 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
-<polyline points='37.05,139.11 712.03,139.11 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
-<polyline points='114.93,288.91 244.74,268.40 374.54,271.33 504.34,244.97 634.15,237.02 ' style='stroke-width: 3.84; stroke: #7A9EB5; stroke-linecap: butt;' />
-<polyline points='114.93,297.28 244.74,255.43 374.54,232.42 504.34,183.88 634.15,161.71 ' style='stroke-width: 3.84; stroke: #C86448; stroke-linecap: butt;' />
-<circle cx='114.93' cy='288.91' r='4.69' style='stroke-width: 0.84; stroke: #7A9EB5; fill: #7A9EB5;' />
-<circle cx='244.74' cy='268.40' r='4.69' style='stroke-width: 0.84; stroke: #7A9EB5; fill: #7A9EB5;' />
-<circle cx='374.54' cy='271.33' r='4.69' style='stroke-width: 0.84; stroke: #7A9EB5; fill: #7A9EB5;' />
-<circle cx='504.34' cy='244.97' r='4.69' style='stroke-width: 0.84; stroke: #7A9EB5; fill: #7A9EB5;' />
-<circle cx='634.15' cy='237.02' r='4.69' style='stroke-width: 0.84; stroke: #7A9EB5; fill: #7A9EB5;' />
-<circle cx='114.93' cy='297.28' r='4.69' style='stroke-width: 0.84; stroke: #C86448; fill: #C86448;' />
-<circle cx='244.74' cy='255.43' r='4.69' style='stroke-width: 0.84; stroke: #C86448; fill: #C86448;' />
-<circle cx='374.54' cy='232.42' r='4.69' style='stroke-width: 0.84; stroke: #C86448; fill: #C86448;' />
-<circle cx='504.34' cy='183.88' r='4.69' style='stroke-width: 0.84; stroke: #C86448; fill: #C86448;' />
-<circle cx='634.15' cy='161.71' r='4.69' style='stroke-width: 0.84; stroke: #C86448; fill: #C86448;' />
-<text x='643.33' y='240.74' style='font-size: 10.81px; font-weight: bold;fill: #7A9EB5; font-family: "Liberation Sans";' textLength='30.59px' lengthAdjust='spacingAndGlyphs'>26.6%</text>
-<text x='643.33' y='165.42' style='font-size: 10.81px; font-weight: bold;fill: #C86448; font-family: "Liberation Sans";' textLength='30.59px' lengthAdjust='spacingAndGlyphs'>44.6%</text>
-<line x1='543.29' y1='232.00' x2='543.29' y2='166.73' style='stroke-width: 1.07; stroke: #4A443E; stroke-linecap: butt;' />
-<polyline points='540.45,227.09 543.29,232.00 546.12,227.09 ' style='stroke-width: 1.07; stroke: #4A443E; stroke-linecap: butt;' />
-<polyline points='546.12,171.64 543.29,166.73 540.45,171.64 ' style='stroke-width: 1.07; stroke: #4A443E; stroke-linecap: butt;' />
-<text x='582.23' y='202.49' text-anchor='middle' style='font-size: 9.10px; font-style: italic;fill: #4A443E; font-family: "Liberation Sans";' textLength='24.80px' lengthAdjust='spacingAndGlyphs'>18 pts</text>
+<g clip-path='url(#cpMzkuMjV8NzEyLjAzfDEyMS4xNXwzNTcuOTU=)'>
+<polyline points='39.25,347.19 712.03,347.19 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
+<polyline points='39.25,305.79 712.03,305.79 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
+<polyline points='39.25,264.39 712.03,264.39 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
+<polyline points='39.25,222.99 712.03,222.99 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
+<polyline points='39.25,181.59 712.03,181.59 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
+<polyline points='39.25,140.19 712.03,140.19 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
+<polyline points='116.88,288.40 246.26,268.12 375.64,271.01 505.02,244.93 634.40,237.07 ' style='stroke-width: 3.84; stroke: #7A9EB5; stroke-linecap: butt;' />
+<polyline points='116.88,296.68 246.26,255.28 375.64,232.51 505.02,184.49 634.40,162.55 ' style='stroke-width: 3.84; stroke: #C86448; stroke-linecap: butt;' />
+<circle cx='116.88' cy='288.40' r='4.69' style='stroke-width: 0.84; stroke: #7A9EB5; fill: #7A9EB5;' />
+<circle cx='246.26' cy='268.12' r='4.69' style='stroke-width: 0.84; stroke: #7A9EB5; fill: #7A9EB5;' />
+<circle cx='375.64' cy='271.01' r='4.69' style='stroke-width: 0.84; stroke: #7A9EB5; fill: #7A9EB5;' />
+<circle cx='505.02' cy='244.93' r='4.69' style='stroke-width: 0.84; stroke: #7A9EB5; fill: #7A9EB5;' />
+<circle cx='634.40' cy='237.07' r='4.69' style='stroke-width: 0.84; stroke: #7A9EB5; fill: #7A9EB5;' />
+<circle cx='116.88' cy='296.68' r='4.69' style='stroke-width: 0.84; stroke: #C86448; fill: #C86448;' />
+<circle cx='246.26' cy='255.28' r='4.69' style='stroke-width: 0.84; stroke: #C86448; fill: #C86448;' />
+<circle cx='375.64' cy='232.51' r='4.69' style='stroke-width: 0.84; stroke: #C86448; fill: #C86448;' />
+<circle cx='505.02' cy='184.49' r='4.69' style='stroke-width: 0.84; stroke: #C86448; fill: #C86448;' />
+<circle cx='634.40' cy='162.55' r='4.69' style='stroke-width: 0.84; stroke: #C86448; fill: #C86448;' />
+<text x='645.64' y='241.01' style='font-size: 10.81px; font-weight: bold;fill: #7A9EB5; font-family: "DejaVu Sans";' textLength='37.45px' lengthAdjust='spacingAndGlyphs'>26.6%</text>
+<text x='645.64' y='166.49' style='font-size: 10.81px; font-weight: bold;fill: #C86448; font-family: "DejaVu Sans";' textLength='37.45px' lengthAdjust='spacingAndGlyphs'>44.6%</text>
+<line x1='543.84' y1='232.10' x2='543.84' y2='167.52' style='stroke-width: 1.07; stroke: #4A443E; stroke-linecap: butt;' />
+<polyline points='541.00,227.19 543.84,232.10 546.67,227.19 ' style='stroke-width: 1.07; stroke: #4A443E; stroke-linecap: butt;' />
+<polyline points='546.67,172.43 543.84,167.52 541.00,172.43 ' style='stroke-width: 1.07; stroke: #4A443E; stroke-linecap: butt;' />
+<text x='582.65' y='203.12' text-anchor='middle' style='font-size: 9.10px; font-style: italic;fill: #4A443E; font-family: "DejaVu Sans";' textLength='28.52px' lengthAdjust='spacingAndGlyphs'>18 pts</text>
 </g>
 <g clip-path='url(#cpMC4wMHw3MjAuMDB8MC4wMHw0MzIuMDA=)'>
-<polyline points='37.05,359.20 37.05,119.86 ' style='stroke-width: 0.85; stroke: #D4C9BA; stroke-linecap: butt;' />
-<text x='27.99' y='351.77' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='14.45px' lengthAdjust='spacingAndGlyphs'>0%</text>
-<text x='27.99' y='309.92' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='20.02px' lengthAdjust='spacingAndGlyphs'>10%</text>
-<text x='27.99' y='268.08' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='20.02px' lengthAdjust='spacingAndGlyphs'>20%</text>
-<text x='27.99' y='226.24' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='20.02px' lengthAdjust='spacingAndGlyphs'>30%</text>
-<text x='27.99' y='184.39' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='20.02px' lengthAdjust='spacingAndGlyphs'>40%</text>
-<text x='27.99' y='142.55' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='20.02px' lengthAdjust='spacingAndGlyphs'>50%</text>
-<polyline points='33.81,348.32 37.05,348.32 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='33.81,306.48 37.05,306.48 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='33.81,264.64 37.05,264.64 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='33.81,222.80 37.05,222.80 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='33.81,180.95 37.05,180.95 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='33.81,139.11 37.05,139.11 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='37.05,359.20 712.03,359.20 ' style='stroke-width: 0.85; stroke: #D4C9BA; stroke-linecap: butt;' />
-<polyline points='114.93,362.44 114.93,359.20 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='244.74,362.44 244.74,359.20 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='374.54,362.44 374.54,359.20 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='504.34,362.44 504.34,359.20 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='634.15,362.44 634.15,359.20 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<text x='114.93' y='375.15' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='16.97px' lengthAdjust='spacingAndGlyphs'>65+</text>
-<text x='244.74' y='375.15' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='25.58px' lengthAdjust='spacingAndGlyphs'>55-64</text>
-<text x='374.54' y='375.15' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='25.58px' lengthAdjust='spacingAndGlyphs'>45-54</text>
-<text x='504.34' y='375.15' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='25.58px' lengthAdjust='spacingAndGlyphs'>35-44</text>
-<text x='634.15' y='375.15' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='25.58px' lengthAdjust='spacingAndGlyphs'>25-34</text>
-<text x='374.54' y='388.03' text-anchor='middle' style='font-size: 11.00px;fill: #4A443E; font-family: "Liberation Sans";' textLength='82.03px' lengthAdjust='spacingAndGlyphs'>Cohorte de edad</text>
-<line x1='45.26' y1='91.80' x2='59.08' y2='91.80' style='stroke-width: 3.84; stroke: #7A9EB5; stroke-linecap: butt;' />
-<circle cx='52.17' cy='91.80' r='4.69' style='stroke-width: 0.84; stroke: #7A9EB5; fill: #7A9EB5;' />
-<line x1='107.49' y1='91.80' x2='121.31' y2='91.80' style='stroke-width: 3.84; stroke: #C86448; stroke-linecap: butt;' />
-<circle cx='114.40' cy='91.80' r='4.69' style='stroke-width: 0.84; stroke: #C86448; fill: #C86448;' />
-<text x='67.28' y='94.89' style='font-size: 9.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='32.00px' lengthAdjust='spacingAndGlyphs'>Hombre</text>
-<text x='129.51' y='94.89' style='font-size: 9.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='22.50px' lengthAdjust='spacingAndGlyphs'>Mujer</text>
-<text x='37.05' y='45.00' style='font-size: 13.00px;fill: #4A443E; font-family: "Liberation Sans";' textLength='440.92px' lengthAdjust='spacingAndGlyphs'>% con educación superior o más · Por cohorte de edad y sexo · Censo 2022</text>
-<text x='37.05' y='59.04' style='font-size: 13.00px;fill: #4A443E; font-family: "Liberation Sans";' textLength='408.05px' lengthAdjust='spacingAndGlyphs'>En 65+, los hombres tenían ventaja. En 25-34, las mujeres la duplican.</text>
-<text x='37.05' y='24.34' style='font-size: 18.00px; font-weight: bold;fill: #1A1512; font-family: "Liberation Sans";' textLength='476.33px' lengthAdjust='spacingAndGlyphs'>Las mujeres superaron a los hombres y la brecha crece</text>
-<text x='712.03' y='408.46' text-anchor='end' style='font-size: 9.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='365.34px' lengthAdjust='spacingAndGlyphs'>Fuente: Censo Nacional de Población y Vivienda 2022, ONE · Elaboración: Leonardo Mena</text>
-<text x='712.03' y='418.18' text-anchor='end' style='font-size: 9.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='151.50px' lengthAdjust='spacingAndGlyphs'>leo8221.github.io/leonardo-mena-blog</text>
+<polyline points='39.25,357.95 39.25,121.15 ' style='stroke-width: 0.85; stroke: #D4C9BA; stroke-linecap: butt;' />
+<text x='30.19' y='350.83' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='15.86px' lengthAdjust='spacingAndGlyphs'>0%</text>
+<text x='30.19' y='309.43' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='22.22px' lengthAdjust='spacingAndGlyphs'>10%</text>
+<text x='30.19' y='268.04' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='22.22px' lengthAdjust='spacingAndGlyphs'>20%</text>
+<text x='30.19' y='226.64' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='22.22px' lengthAdjust='spacingAndGlyphs'>30%</text>
+<text x='30.19' y='185.24' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='22.22px' lengthAdjust='spacingAndGlyphs'>40%</text>
+<text x='30.19' y='143.84' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='22.22px' lengthAdjust='spacingAndGlyphs'>50%</text>
+<polyline points='36.02,347.19 39.25,347.19 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='36.02,305.79 39.25,305.79 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='36.02,264.39 39.25,264.39 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='36.02,222.99 39.25,222.99 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='36.02,181.59 39.25,181.59 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='36.02,140.19 39.25,140.19 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='39.25,357.95 712.03,357.95 ' style='stroke-width: 0.85; stroke: #D4C9BA; stroke-linecap: butt;' />
+<polyline points='116.88,361.19 116.88,357.95 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='246.26,361.19 246.26,357.95 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='375.64,361.19 375.64,357.95 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='505.02,361.19 505.02,357.95 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='634.40,361.19 634.40,357.95 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<text x='116.88' y='374.31' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='21.09px' lengthAdjust='spacingAndGlyphs'>65+</text>
+<text x='246.26' y='374.31' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='29.05px' lengthAdjust='spacingAndGlyphs'>55-64</text>
+<text x='375.64' y='374.31' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='29.05px' lengthAdjust='spacingAndGlyphs'>45-54</text>
+<text x='505.02' y='374.31' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='29.05px' lengthAdjust='spacingAndGlyphs'>35-44</text>
+<text x='634.40' y='374.31' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='29.05px' lengthAdjust='spacingAndGlyphs'>25-34</text>
+<text x='375.64' y='387.65' text-anchor='middle' style='font-size: 11.00px;fill: #4A443E; font-family: "DejaVu Sans";' textLength='91.94px' lengthAdjust='spacingAndGlyphs'>Cohorte de edad</text>
+<line x1='47.46' y1='93.08' x2='61.28' y2='93.08' style='stroke-width: 3.84; stroke: #7A9EB5; stroke-linecap: butt;' />
+<circle cx='54.37' cy='93.08' r='4.69' style='stroke-width: 0.84; stroke: #7A9EB5; fill: #7A9EB5;' />
+<line x1='113.47' y1='93.08' x2='127.30' y2='93.08' style='stroke-width: 3.84; stroke: #C86448; stroke-linecap: butt;' />
+<circle cx='120.38' cy='93.08' r='4.69' style='stroke-width: 0.84; stroke: #C86448; fill: #C86448;' />
+<text x='69.49' y='96.36' style='font-size: 9.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='35.78px' lengthAdjust='spacingAndGlyphs'>Hombre</text>
+<text x='135.50' y='96.36' style='font-size: 9.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='25.20px' lengthAdjust='spacingAndGlyphs'>Mujer</text>
+<text x='39.25' y='46.28' style='font-size: 13.00px;fill: #4A443E; font-family: "DejaVu Sans";' textLength='490.84px' lengthAdjust='spacingAndGlyphs'>% con educación superior o más · Por cohorte de edad y sexo · Censo 2022</text>
+<text x='39.25' y='60.32' style='font-size: 13.00px;fill: #4A443E; font-family: "DejaVu Sans";' textLength='462.45px' lengthAdjust='spacingAndGlyphs'>En 65+, los hombres tenían ventaja. En 25-34, las mujeres la duplican.</text>
+<text x='39.25' y='25.08' style='font-size: 18.00px; font-weight: bold;fill: #1A1512; font-family: "DejaVu Sans";' textLength='560.41px' lengthAdjust='spacingAndGlyphs'>Las mujeres superaron a los hombres y la brecha crece</text>
+<text x='712.03' y='408.45' text-anchor='end' style='font-size: 9.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='403.28px' lengthAdjust='spacingAndGlyphs'>Fuente: Censo Nacional de Población y Vivienda 2022, ONE · Elaboración: Leonardo Mena</text>
+<text x='712.03' y='418.17' text-anchor='end' style='font-size: 9.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='173.17px' lengthAdjust='spacingAndGlyphs'>leo8221.github.io/leonardo-mena-blog</text>
 </g>
 </g>
 <style id="lm-chart-theme">/* svglite escribe colores inline. Adaptamos papel, texto y luminosidad de la

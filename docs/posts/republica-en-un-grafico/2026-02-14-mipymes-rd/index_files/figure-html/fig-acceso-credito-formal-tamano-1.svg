@@ -26,57 +26,57 @@
   </clipPath>
 </defs>
 <g clip-path='url(#cpMC4wMHw3MjAuMDB8MC4wMHw1MDQuMDA=)'>
-<rect x='0.000000000000064' y='-0.000000000000057' width='720.00' height='504.00' style='stroke-width: 1.26; stroke: none; fill: #F7F7F4;' />
+<rect x='0.000000000000064' y='-0.00000000000011' width='720.00' height='504.00' style='stroke-width: 1.26; stroke: none; fill: #F7F7F4;' />
 </g>
 <defs>
-  <clipPath id='cpNTAuMTR8NzEyLjAzfDEwNS44Mnw0NDQuMjk='>
-    <rect x='50.14' y='105.82' width='661.89' height='338.47' />
+  <clipPath id='cpNTIuODB8NzEyLjAzfDEwNy4xMXw0NDMuNTA='>
+    <rect x='52.80' y='107.11' width='659.23' height='336.39' />
   </clipPath>
 </defs>
-<g clip-path='url(#cpNTAuMTR8NzEyLjAzfDEwNS44Mnw0NDQuMjk=)'>
-<polyline points='50.14,444.29 712.03,444.29 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
-<polyline points='50.14,336.84 712.03,336.84 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
-<polyline points='50.14,229.39 712.03,229.39 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
-<polyline points='50.14,121.94 712.03,121.94 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
-<rect x='303.52' y='255.18' width='72.39' height='189.11' style='stroke-width: 0.64; stroke: #D4C9BA; stroke-linecap: butt; stroke-linejoin: miter; fill: #6B7554;' />
-<rect x='386.26' y='258.40' width='72.39' height='185.89' style='stroke-width: 0.64; stroke: #D4C9BA; stroke-linecap: butt; stroke-linejoin: miter; fill: #C86448;' />
-<rect x='510.36' y='215.42' width='72.39' height='228.87' style='stroke-width: 0.64; stroke: #D4C9BA; stroke-linecap: butt; stroke-linejoin: miter; fill: #6B7554;' />
-<rect x='593.10' y='210.59' width='72.39' height='233.70' style='stroke-width: 0.64; stroke: #D4C9BA; stroke-linecap: butt; stroke-linejoin: miter; fill: #C86448;' />
-<rect x='101.85' y='169.76' width='144.79' height='274.53' style='stroke-width: 0.64; stroke: #D4C9BA; stroke-linecap: butt; stroke-linejoin: miter; fill: #6B7554;' />
-<text x='339.72' y='251.26' text-anchor='middle' style='font-size: 11.38px; font-weight: bold;fill: #1A1512; font-family: "Liberation Sans";' textLength='32.25px' lengthAdjust='spacingAndGlyphs'>35.2%</text>
-<text x='422.45' y='254.49' text-anchor='middle' style='font-size: 11.38px; font-weight: bold;fill: #1A1512; font-family: "Liberation Sans";' textLength='32.25px' lengthAdjust='spacingAndGlyphs'>34.6%</text>
-<text x='546.56' y='211.51' text-anchor='middle' style='font-size: 11.38px; font-weight: bold;fill: #1A1512; font-family: "Liberation Sans";' textLength='32.25px' lengthAdjust='spacingAndGlyphs'>42.6%</text>
-<text x='629.29' y='206.67' text-anchor='middle' style='font-size: 11.38px; font-weight: bold;fill: #1A1512; font-family: "Liberation Sans";' textLength='32.25px' lengthAdjust='spacingAndGlyphs'>43.5%</text>
-<text x='174.24' y='165.84' text-anchor='middle' style='font-size: 11.38px; font-weight: bold;fill: #1A1512; font-family: "Liberation Sans";' textLength='32.25px' lengthAdjust='spacingAndGlyphs'>51.1%</text>
-<line x1='50.14' y1='255.18' x2='712.03' y2='255.18' style='stroke-width: 1.07; stroke: #C86448; stroke-opacity: 0.70; stroke-dasharray: 5.69,5.69; stroke-linecap: butt;' />
-<text x='484.50' y='253.81' style='font-size: 8.54px; font-style: italic;fill: #C86448; font-family: "Liberation Sans";' textLength='75.91px' lengthAdjust='spacingAndGlyphs'>35.2%: Micro formal</text>
+<g clip-path='url(#cpNTIuODB8NzEyLjAzfDEwNy4xMXw0NDMuNTA=)'>
+<polyline points='52.80,443.50 712.03,443.50 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
+<polyline points='52.80,336.71 712.03,336.71 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
+<polyline points='52.80,229.92 712.03,229.92 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
+<polyline points='52.80,123.13 712.03,123.13 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
+<rect x='305.16' y='255.55' width='72.10' height='187.95' style='stroke-width: 0.64; stroke: #D4C9BA; stroke-linecap: butt; stroke-linejoin: miter; fill: #6B7554;' />
+<rect x='387.57' y='258.75' width='72.10' height='184.75' style='stroke-width: 0.64; stroke: #D4C9BA; stroke-linecap: butt; stroke-linejoin: miter; fill: #C86448;' />
+<rect x='511.17' y='216.04' width='72.10' height='227.46' style='stroke-width: 0.64; stroke: #D4C9BA; stroke-linecap: butt; stroke-linejoin: miter; fill: #6B7554;' />
+<rect x='593.58' y='211.23' width='72.10' height='232.27' style='stroke-width: 0.64; stroke: #D4C9BA; stroke-linecap: butt; stroke-linejoin: miter; fill: #C86448;' />
+<rect x='104.31' y='170.65' width='144.21' height='272.85' style='stroke-width: 0.64; stroke: #D4C9BA; stroke-linecap: butt; stroke-linejoin: miter; fill: #6B7554;' />
+<text x='341.21' y='251.40' text-anchor='middle' style='font-size: 11.38px; font-weight: bold;fill: #1A1512; font-family: "DejaVu Sans";' textLength='39.48px' lengthAdjust='spacingAndGlyphs'>35.2%</text>
+<text x='423.62' y='254.61' text-anchor='middle' style='font-size: 11.38px; font-weight: bold;fill: #1A1512; font-family: "DejaVu Sans";' textLength='39.48px' lengthAdjust='spacingAndGlyphs'>34.6%</text>
+<text x='547.22' y='211.89' text-anchor='middle' style='font-size: 11.38px; font-weight: bold;fill: #1A1512; font-family: "DejaVu Sans";' textLength='39.48px' lengthAdjust='spacingAndGlyphs'>42.6%</text>
+<text x='629.63' y='207.08' text-anchor='middle' style='font-size: 11.38px; font-weight: bold;fill: #1A1512; font-family: "DejaVu Sans";' textLength='39.48px' lengthAdjust='spacingAndGlyphs'>43.5%</text>
+<text x='176.41' y='166.50' text-anchor='middle' style='font-size: 11.38px; font-weight: bold;fill: #1A1512; font-family: "DejaVu Sans";' textLength='39.48px' lengthAdjust='spacingAndGlyphs'>51.1%</text>
+<line x1='52.80' y1='255.55' x2='712.03' y2='255.55' style='stroke-width: 1.07; stroke: #C86448; stroke-opacity: 0.70; stroke-dasharray: 5.69,5.69; stroke-linecap: butt;' />
+<text x='485.42' y='254.39' style='font-size: 8.54px; font-style: italic;fill: #C86448; font-family: "DejaVu Sans";' textLength='86.19px' lengthAdjust='spacingAndGlyphs'>35.2%: Micro formal</text>
 </g>
 <g clip-path='url(#cpMC4wMHw3MjAuMDB8MC4wMHw1MDQuMDA=)'>
-<polyline points='50.14,444.29 50.14,105.82 ' style='stroke-width: 0.85; stroke: #D4C9BA; stroke-linecap: butt;' />
-<text x='41.07' y='447.73' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='14.45px' lengthAdjust='spacingAndGlyphs'>0%</text>
-<text x='41.07' y='340.28' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='20.02px' lengthAdjust='spacingAndGlyphs'>20%</text>
-<text x='41.07' y='232.83' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='20.02px' lengthAdjust='spacingAndGlyphs'>40%</text>
-<text x='41.07' y='125.38' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='20.02px' lengthAdjust='spacingAndGlyphs'>60%</text>
-<polyline points='46.90,444.29 50.14,444.29 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='46.90,336.84 50.14,336.84 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='46.90,229.39 50.14,229.39 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='46.90,121.94 50.14,121.94 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='50.14,444.29 712.03,444.29 ' style='stroke-width: 0.85; stroke: #D4C9BA; stroke-linecap: butt;' />
-<polyline points='174.24,447.53 174.24,444.29 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='381.08,447.53 381.08,444.29 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='587.93,447.53 587.93,444.29 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<text x='174.24' y='460.24' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='45.56px' lengthAdjust='spacingAndGlyphs'>MEDIANA</text>
-<text x='381.08' y='460.24' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='33.33px' lengthAdjust='spacingAndGlyphs'>MICRO</text>
-<text x='587.93' y='460.24' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='48.91px' lengthAdjust='spacingAndGlyphs'>PEQUEÑA</text>
-<text transform='translate(15.54,275.06) rotate(-90)' text-anchor='middle' style='font-size: 11.00px;fill: #4A443E; font-family: "Liberation Sans";' textLength='96.66px' lengthAdjust='spacingAndGlyphs'>Tasa de acceso (%)</text>
-<rect x='57.04' y='69.54' width='16.43' height='16.43' style='stroke-width: 0.64; stroke: #D4C9BA; stroke-linecap: butt; stroke-linejoin: miter; fill: #6B7554;' />
-<rect x='115.27' y='69.54' width='16.43' height='16.43' style='stroke-width: 0.64; stroke: #D4C9BA; stroke-linecap: butt; stroke-linejoin: miter; fill: #C86448;' />
-<text x='80.37' y='80.85' style='font-size: 9.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='28.00px' lengthAdjust='spacingAndGlyphs'>Formal</text>
-<text x='138.60' y='80.85' style='font-size: 9.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='32.50px' lengthAdjust='spacingAndGlyphs'>Informal</text>
-<text x='50.14' y='45.00' style='font-size: 13.00px;fill: #4A443E; font-family: "Liberation Sans";' textLength='372.25px' lengthAdjust='spacingAndGlyphs'>Tasa de acceso a crédito por tamaño de empresa y estatus legal</text>
-<text x='50.14' y='24.34' style='font-size: 18.00px; font-weight: bold;fill: #1A1512; font-family: "Liberation Sans";' textLength='352.14px' lengthAdjust='spacingAndGlyphs'>El tamaño importa más que la formalidad</text>
-<text x='712.03' y='480.46' text-anchor='end' style='font-size: 9.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='232.34px' lengthAdjust='spacingAndGlyphs'>Fuente: ENMIPYMES 2023 | Elaboración: Leonardo Mena</text>
-<text x='712.03' y='490.18' text-anchor='end' style='font-size: 9.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='300.00px' lengthAdjust='spacingAndGlyphs'>Nota: La línea punteada marca la tasa de microempresas formales (35.2%)</text>
+<polyline points='52.80,443.50 52.80,107.11 ' style='stroke-width: 0.85; stroke: #D4C9BA; stroke-linecap: butt;' />
+<text x='43.74' y='447.14' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='15.86px' lengthAdjust='spacingAndGlyphs'>0%</text>
+<text x='43.74' y='340.36' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='22.22px' lengthAdjust='spacingAndGlyphs'>20%</text>
+<text x='43.74' y='233.57' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='22.22px' lengthAdjust='spacingAndGlyphs'>40%</text>
+<text x='43.74' y='126.78' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='22.22px' lengthAdjust='spacingAndGlyphs'>60%</text>
+<polyline points='49.57,443.50 52.80,443.50 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='49.57,336.71 52.80,336.71 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='49.57,229.92 52.80,229.92 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='49.57,123.13 52.80,123.13 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='52.80,443.50 712.03,443.50 ' style='stroke-width: 0.85; stroke: #D4C9BA; stroke-linecap: butt;' />
+<polyline points='176.41,446.74 176.41,443.50 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='382.42,446.74 382.42,443.50 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='588.42,446.74 588.42,443.50 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<text x='176.41' y='459.86' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='46.77px' lengthAdjust='spacingAndGlyphs'>MEDIANA</text>
+<text x='382.42' y='459.86' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='33.39px' lengthAdjust='spacingAndGlyphs'>MICRO</text>
+<text x='588.42' y='459.86' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='48.17px' lengthAdjust='spacingAndGlyphs'>PEQUEÑA</text>
+<text transform='translate(15.99,275.30) rotate(-90.00)' text-anchor='middle' style='font-size: 11.00px;fill: #4A443E; font-family: "DejaVu Sans";' textLength='105.45px' lengthAdjust='spacingAndGlyphs'>Tasa de acceso (%)</text>
+<rect x='59.70' y='70.83' width='16.43' height='16.43' style='stroke-width: 0.64; stroke: #D4C9BA; stroke-linecap: butt; stroke-linejoin: miter; fill: #6B7554;' />
+<rect x='120.61' y='70.83' width='16.43' height='16.43' style='stroke-width: 0.64; stroke: #D4C9BA; stroke-linecap: butt; stroke-linejoin: miter; fill: #C86448;' />
+<text x='83.03' y='82.32' style='font-size: 9.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='30.67px' lengthAdjust='spacingAndGlyphs'>Formal</text>
+<text x='143.94' y='82.32' style='font-size: 9.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='37.36px' lengthAdjust='spacingAndGlyphs'>Informal</text>
+<text x='52.80' y='46.28' style='font-size: 13.00px;fill: #4A443E; font-family: "DejaVu Sans";' textLength='419.58px' lengthAdjust='spacingAndGlyphs'>Tasa de acceso a crédito por tamaño de empresa y estatus legal</text>
+<text x='52.80' y='25.08' style='font-size: 18.00px; font-weight: bold;fill: #1A1512; font-family: "DejaVu Sans";' textLength='420.72px' lengthAdjust='spacingAndGlyphs'>El tamaño importa más que la formalidad</text>
+<text x='712.03' y='480.45' text-anchor='end' style='font-size: 9.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='251.73px' lengthAdjust='spacingAndGlyphs'>Fuente: ENMIPYMES 2023 | Elaboración: Leonardo Mena</text>
+<text x='712.03' y='490.17' text-anchor='end' style='font-size: 9.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='338.86px' lengthAdjust='spacingAndGlyphs'>Nota: La línea punteada marca la tasa de microempresas formales (35.2%)</text>
 </g>
 </g>
 <style id="lm-chart-theme">/* svglite escribe colores inline. Adaptamos papel, texto y luminosidad de la

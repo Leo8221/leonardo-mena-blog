@@ -26,43 +26,43 @@
   </clipPath>
 </defs>
 <g clip-path='url(#cpMC4wMHw1MDQuMDB8MC4wMHwzNjAuMDA=)'>
-<rect x='0.00' y='0.00' width='504.00' height='360.00' style='stroke-width: 1.26; stroke: none; fill: #F7F7F4;' />
+<rect x='0.000000000000064' y='0.00' width='504.00' height='360.00' style='stroke-width: 1.26; stroke: none; fill: #F7F7F4;' />
 </g>
 <defs>
-  <clipPath id='cpNDEuMjV8NDk2LjAzfDgyLjA4fDMzMC4wMg=='>
-    <rect x='41.25' y='82.08' width='454.78' height='247.94' />
+  <clipPath id='cpNDMuMzB8NDk2LjAzfDgzLjM3fDMyOS42MA=='>
+    <rect x='43.30' y='83.37' width='452.73' height='246.24' />
   </clipPath>
 </defs>
-<g clip-path='url(#cpNDEuMjV8NDk2LjAzfDgyLjA4fDMzMC4wMg==)'>
-<polyline points='41.25,318.75 496.03,318.75 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
-<polyline points='41.25,243.62 496.03,243.62 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
-<polyline points='41.25,168.48 496.03,168.48 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
-<polyline points='41.25,93.35 496.03,93.35 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
-<rect x='83.88' y='93.35' width='85.27' height='225.40' style='stroke-width: 1.26; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #C86448;' />
-<rect x='226.00' y='206.05' width='85.27' height='112.70' style='stroke-width: 1.26; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #343A40;' />
-<rect x='368.12' y='281.18' width='85.27' height='37.57' style='stroke-width: 1.26; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #6B7554;' />
+<g clip-path='url(#cpNDMuMzB8NDk2LjAzfDgzLjM3fDMyOS42MA==)'>
+<polyline points='43.30,318.41 496.03,318.41 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
+<polyline points='43.30,243.79 496.03,243.79 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
+<polyline points='43.30,169.18 496.03,169.18 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
+<polyline points='43.30,94.56 496.03,94.56 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
+<rect x='85.75' y='94.56' width='84.89' height='223.85' style='stroke-width: 1.26; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #C86448;' />
+<rect x='227.22' y='206.49' width='84.89' height='111.93' style='stroke-width: 1.26; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #343A40;' />
+<rect x='368.70' y='281.10' width='84.89' height='37.31' style='stroke-width: 1.26; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #6B7554;' />
 </g>
 <g clip-path='url(#cpMC4wMHw1MDQuMDB8MC4wMHwzNjAuMDA=)'>
-<polyline points='41.25,330.02 41.25,82.08 ' style='stroke-width: 0.85; stroke: #D4C9BA; stroke-linecap: butt;' />
-<text x='32.18' y='322.19' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='5.56px' lengthAdjust='spacingAndGlyphs'>0</text>
-<text x='32.18' y='247.06' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='11.12px' lengthAdjust='spacingAndGlyphs'>20</text>
-<text x='32.18' y='171.93' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='11.12px' lengthAdjust='spacingAndGlyphs'>40</text>
-<text x='32.18' y='96.79' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='11.12px' lengthAdjust='spacingAndGlyphs'>60</text>
-<polyline points='38.01,318.75 41.25,318.75 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='38.01,243.62 41.25,243.62 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='38.01,168.48 41.25,168.48 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='38.01,93.35 41.25,93.35 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='41.25,330.02 496.03,330.02 ' style='stroke-width: 0.85; stroke: #D4C9BA; stroke-linecap: butt;' />
-<polyline points='126.52,333.26 126.52,330.02 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='268.64,333.26 268.64,330.02 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='410.76,333.26 410.76,330.02 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<text x='126.52' y='345.97' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='121.19px' lengthAdjust='spacingAndGlyphs'>Gasolina (Gasto defensivo)</text>
-<text x='268.64' y='345.97' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='103.38px' lengthAdjust='spacingAndGlyphs'>Mecánico (Reparación)</text>
-<text x='410.76' y='345.97' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='63.36px' lengthAdjust='spacingAndGlyphs'>Salud (Estrés)</text>
-<text transform='translate(15.54,206.05) rotate(-90)' text-anchor='middle' style='font-size: 11.00px;fill: #4A443E; font-family: "Liberation Sans";' textLength='90.50px' lengthAdjust='spacingAndGlyphs'>Pesos (simulados)</text>
-<text x='41.25' y='64.44' style='font-size: 13.00px;fill: #4A443E; font-family: "Liberation Sans";' textLength='234.86px' lengthAdjust='spacingAndGlyphs'>El costo de un 'tapón' en Santo Domingo</text>
-<text x='41.25' y='24.34' style='font-size: 18.00px; font-weight: bold;fill: #1A1512; font-family: "Liberation Sans";' textLength='300.16px' lengthAdjust='spacingAndGlyphs'>Actividades que suman al PIB pero</text>
-<text x='41.25' y='43.78' style='font-size: 18.00px; font-weight: bold;fill: #1A1512; font-family: "Liberation Sans";' textLength='127.08px' lengthAdjust='spacingAndGlyphs'>no al bienestar</text>
+<polyline points='43.30,329.60 43.30,83.37 ' style='stroke-width: 0.85; stroke: #D4C9BA; stroke-linecap: butt;' />
+<text x='34.24' y='322.06' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='6.36px' lengthAdjust='spacingAndGlyphs'>0</text>
+<text x='34.24' y='247.44' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='12.72px' lengthAdjust='spacingAndGlyphs'>20</text>
+<text x='34.24' y='172.82' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='12.72px' lengthAdjust='spacingAndGlyphs'>40</text>
+<text x='34.24' y='98.21' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='12.72px' lengthAdjust='spacingAndGlyphs'>60</text>
+<polyline points='40.07,318.41 43.30,318.41 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='40.07,243.79 43.30,243.79 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='40.07,169.18 43.30,169.18 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='40.07,94.56 43.30,94.56 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='43.30,329.60 496.03,329.60 ' style='stroke-width: 0.85; stroke: #D4C9BA; stroke-linecap: butt;' />
+<polyline points='128.19,332.84 128.19,329.60 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='269.67,332.84 269.67,329.60 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='411.14,332.84 411.14,329.60 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<text x='128.19' y='345.96' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='135.06px' lengthAdjust='spacingAndGlyphs'>Gasolina (Gasto defensivo)</text>
+<text x='269.67' y='345.96' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='114.25px' lengthAdjust='spacingAndGlyphs'>Mecánico (Reparación)</text>
+<text x='411.14' y='345.96' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='69.61px' lengthAdjust='spacingAndGlyphs'>Salud (Estrés)</text>
+<text transform='translate(15.99,206.49) rotate(-90.00)' text-anchor='middle' style='font-size: 11.00px;fill: #4A443E; font-family: "DejaVu Sans";' textLength='99.05px' lengthAdjust='spacingAndGlyphs'>Pesos (simulados)</text>
+<text x='43.30' y='65.72' style='font-size: 13.00px;fill: #4A443E; font-family: "DejaVu Sans";' textLength='265.39px' lengthAdjust='spacingAndGlyphs'>El costo de un 'tapón' en Santo Domingo</text>
+<text x='43.30' y='25.08' style='font-size: 18.00px; font-weight: bold;fill: #1A1512; font-family: "DejaVu Sans";' textLength='352.86px' lengthAdjust='spacingAndGlyphs'>Actividades que suman al PIB pero</text>
+<text x='43.30' y='44.52' style='font-size: 18.00px; font-weight: bold;fill: #1A1512; font-family: "DejaVu Sans";' textLength='152.64px' lengthAdjust='spacingAndGlyphs'>no al bienestar</text>
 </g>
 </g>
 <style id="lm-chart-theme">/* svglite escribe colores inline. Adaptamos papel, texto y luminosidad de la

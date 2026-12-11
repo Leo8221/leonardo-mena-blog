@@ -29,72 +29,72 @@
 <rect x='0.00' y='-0.00000000000011' width='720.00' height='432.00' style='stroke-width: 1.26; stroke: none; fill: #F7F7F4;' />
 </g>
 <defs>
-  <clipPath id='cpMzcuMDV8NzEyLjAzfDExOS44NnwzNTkuMjA='>
-    <rect x='37.05' y='119.86' width='674.98' height='239.34' />
+  <clipPath id='cpMzkuMjV8NzEyLjAzfDEyMS4xNXwzNTcuOTU='>
+    <rect x='39.25' y='121.15' width='672.78' height='236.80' />
   </clipPath>
 </defs>
-<g clip-path='url(#cpMzcuMDV8NzEyLjAzfDExOS44NnwzNTkuMjA=)'>
-<polyline points='37.05,348.32 712.03,348.32 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
-<polyline points='37.05,302.99 712.03,302.99 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
-<polyline points='37.05,257.66 712.03,257.66 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
-<polyline points='37.05,212.33 712.03,212.33 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
-<polyline points='37.05,167.01 712.03,167.01 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
-<polyline points='37.05,121.68 712.03,121.68 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
-<polygon points='114.93,274.89 244.74,237.72 374.54,226.39 504.34,183.78 634.15,169.27 634.15,233.19 504.34,253.58 374.54,290.75 244.74,304.35 114.93,328.38 ' style='stroke-width: 0.00; stroke: none; stroke-linecap: butt; fill: #D4C9BA; fill-opacity: 0.25;' />
-<polyline points='114.93,274.89 244.74,237.72 374.54,226.39 504.34,183.78 634.15,169.27 ' style='stroke-width: 1.26; stroke: none; stroke-linecap: butt;' />
-<polyline points='634.15,233.19 504.34,253.58 374.54,290.75 244.74,304.35 114.93,328.38 ' style='stroke-width: 1.26; stroke: none; stroke-linecap: butt;' />
-<polyline points='114.93,328.38 244.74,304.35 374.54,290.75 504.34,253.58 634.15,233.19 ' style='stroke-width: 3.84; stroke: #D4AC0D; stroke-linecap: butt;' />
-<polyline points='114.93,274.89 244.74,237.72 374.54,226.39 504.34,183.78 634.15,169.27 ' style='stroke-width: 3.84; stroke: #6B7554; stroke-linecap: butt;' />
-<circle cx='114.93' cy='274.89' r='4.69' style='stroke-width: 0.84; stroke: #6B7554; fill: #6B7554;' />
-<circle cx='244.74' cy='237.72' r='4.69' style='stroke-width: 0.84; stroke: #6B7554; fill: #6B7554;' />
-<circle cx='374.54' cy='226.39' r='4.69' style='stroke-width: 0.84; stroke: #6B7554; fill: #6B7554;' />
-<circle cx='504.34' cy='183.78' r='4.69' style='stroke-width: 0.84; stroke: #6B7554; fill: #6B7554;' />
-<circle cx='634.15' cy='169.27' r='4.69' style='stroke-width: 0.84; stroke: #6B7554; fill: #6B7554;' />
-<circle cx='114.93' cy='328.38' r='4.69' style='stroke-width: 0.84; stroke: #D4AC0D; fill: #D4AC0D;' />
-<circle cx='244.74' cy='304.35' r='4.69' style='stroke-width: 0.84; stroke: #D4AC0D; fill: #D4AC0D;' />
-<circle cx='374.54' cy='290.75' r='4.69' style='stroke-width: 0.84; stroke: #D4AC0D; fill: #D4AC0D;' />
-<circle cx='504.34' cy='253.58' r='4.69' style='stroke-width: 0.84; stroke: #D4AC0D; fill: #D4AC0D;' />
-<circle cx='634.15' cy='233.19' r='4.69' style='stroke-width: 0.84; stroke: #D4AC0D; fill: #D4AC0D;' />
-<text x='643.33' y='172.99' style='font-size: 10.81px; font-weight: bold;fill: #6B7554; font-family: "Liberation Sans";' textLength='30.59px' lengthAdjust='spacingAndGlyphs'>39.5%</text>
-<text x='643.33' y='236.90' style='font-size: 10.81px; font-weight: bold;fill: #D4AC0D; font-family: "Liberation Sans";' textLength='30.59px' lengthAdjust='spacingAndGlyphs'>25.4%</text>
+<g clip-path='url(#cpMzkuMjV8NzEyLjAzfDEyMS4xNXwzNTcuOTU=)'>
+<polyline points='39.25,347.19 712.03,347.19 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
+<polyline points='39.25,302.34 712.03,302.34 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
+<polyline points='39.25,257.49 712.03,257.49 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
+<polyline points='39.25,212.64 712.03,212.64 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
+<polyline points='39.25,167.79 712.03,167.79 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
+<polyline points='39.25,122.95 712.03,122.95 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-dasharray: 1.00,3.00; stroke-linecap: butt;' />
+<polygon points='116.88,274.53 246.26,237.76 375.64,226.54 505.02,184.39 634.40,170.04 634.40,233.27 505.02,253.45 375.64,290.23 246.26,303.68 116.88,327.45 ' style='stroke-width: 0.00; stroke: none; stroke-linecap: butt; fill: #D4C9BA; fill-opacity: 0.25;' />
+<polyline points='116.88,274.53 246.26,237.76 375.64,226.54 505.02,184.39 634.40,170.04 ' style='stroke-width: 1.26; stroke: none; stroke-linecap: butt;' />
+<polyline points='634.40,233.27 505.02,253.45 375.64,290.23 246.26,303.68 116.88,327.45 ' style='stroke-width: 1.26; stroke: none; stroke-linecap: butt;' />
+<polyline points='116.88,327.45 246.26,303.68 375.64,290.23 505.02,253.45 634.40,233.27 ' style='stroke-width: 3.84; stroke: #D4AC0D; stroke-linecap: butt;' />
+<polyline points='116.88,274.53 246.26,237.76 375.64,226.54 505.02,184.39 634.40,170.04 ' style='stroke-width: 3.84; stroke: #6B7554; stroke-linecap: butt;' />
+<circle cx='116.88' cy='274.53' r='4.69' style='stroke-width: 0.84; stroke: #6B7554; fill: #6B7554;' />
+<circle cx='246.26' cy='237.76' r='4.69' style='stroke-width: 0.84; stroke: #6B7554; fill: #6B7554;' />
+<circle cx='375.64' cy='226.54' r='4.69' style='stroke-width: 0.84; stroke: #6B7554; fill: #6B7554;' />
+<circle cx='505.02' cy='184.39' r='4.69' style='stroke-width: 0.84; stroke: #6B7554; fill: #6B7554;' />
+<circle cx='634.40' cy='170.04' r='4.69' style='stroke-width: 0.84; stroke: #6B7554; fill: #6B7554;' />
+<circle cx='116.88' cy='327.45' r='4.69' style='stroke-width: 0.84; stroke: #D4AC0D; fill: #D4AC0D;' />
+<circle cx='246.26' cy='303.68' r='4.69' style='stroke-width: 0.84; stroke: #D4AC0D; fill: #D4AC0D;' />
+<circle cx='375.64' cy='290.23' r='4.69' style='stroke-width: 0.84; stroke: #D4AC0D; fill: #D4AC0D;' />
+<circle cx='505.02' cy='253.45' r='4.69' style='stroke-width: 0.84; stroke: #D4AC0D; fill: #D4AC0D;' />
+<circle cx='634.40' cy='233.27' r='4.69' style='stroke-width: 0.84; stroke: #D4AC0D; fill: #D4AC0D;' />
+<text x='645.64' y='173.97' style='font-size: 10.81px; font-weight: bold;fill: #6B7554; font-family: "DejaVu Sans";' textLength='37.45px' lengthAdjust='spacingAndGlyphs'>39.5%</text>
+<text x='645.64' y='237.21' style='font-size: 10.81px; font-weight: bold;fill: #D4AC0D; font-family: "DejaVu Sans";' textLength='37.45px' lengthAdjust='spacingAndGlyphs'>25.4%</text>
 </g>
 <g clip-path='url(#cpMC4wMHw3MjAuMDB8MC4wMHw0MzIuMDA=)'>
-<polyline points='37.05,359.20 37.05,119.86 ' style='stroke-width: 0.85; stroke: #D4C9BA; stroke-linecap: butt;' />
-<text x='27.99' y='351.77' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='14.45px' lengthAdjust='spacingAndGlyphs'>0%</text>
-<text x='27.99' y='306.44' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='20.02px' lengthAdjust='spacingAndGlyphs'>10%</text>
-<text x='27.99' y='261.11' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='20.02px' lengthAdjust='spacingAndGlyphs'>20%</text>
-<text x='27.99' y='215.78' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='20.02px' lengthAdjust='spacingAndGlyphs'>30%</text>
-<text x='27.99' y='170.45' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='20.02px' lengthAdjust='spacingAndGlyphs'>40%</text>
-<text x='27.99' y='125.12' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='20.02px' lengthAdjust='spacingAndGlyphs'>50%</text>
-<polyline points='33.81,348.32 37.05,348.32 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='33.81,302.99 37.05,302.99 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='33.81,257.66 37.05,257.66 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='33.81,212.33 37.05,212.33 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='33.81,167.01 37.05,167.01 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='33.81,121.68 37.05,121.68 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='37.05,359.20 712.03,359.20 ' style='stroke-width: 0.85; stroke: #D4C9BA; stroke-linecap: butt;' />
-<polyline points='114.93,362.44 114.93,359.20 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='244.74,362.44 244.74,359.20 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='374.54,362.44 374.54,359.20 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='504.34,362.44 504.34,359.20 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<polyline points='634.15,362.44 634.15,359.20 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
-<text x='114.93' y='375.15' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='16.97px' lengthAdjust='spacingAndGlyphs'>65+</text>
-<text x='244.74' y='375.15' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='25.58px' lengthAdjust='spacingAndGlyphs'>55-64</text>
-<text x='374.54' y='375.15' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='25.58px' lengthAdjust='spacingAndGlyphs'>45-54</text>
-<text x='504.34' y='375.15' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='25.58px' lengthAdjust='spacingAndGlyphs'>35-44</text>
-<text x='634.15' y='375.15' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='25.58px' lengthAdjust='spacingAndGlyphs'>25-34</text>
-<text x='374.54' y='388.03' text-anchor='middle' style='font-size: 11.00px;fill: #4A443E; font-family: "Liberation Sans";' textLength='82.03px' lengthAdjust='spacingAndGlyphs'>Cohorte de edad</text>
-<line x1='45.26' y1='91.80' x2='59.08' y2='91.80' style='stroke-width: 3.84; stroke: #6B7554; stroke-linecap: butt;' />
-<circle cx='52.17' cy='91.80' r='4.69' style='stroke-width: 0.84; stroke: #6B7554; fill: #6B7554;' />
-<line x1='104.99' y1='91.80' x2='118.81' y2='91.80' style='stroke-width: 3.84; stroke: #D4AC0D; stroke-linecap: butt;' />
-<circle cx='111.90' cy='91.80' r='4.69' style='stroke-width: 0.84; stroke: #D4AC0D; fill: #D4AC0D;' />
-<text x='67.28' y='94.89' style='font-size: 9.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='29.50px' lengthAdjust='spacingAndGlyphs'>Urbano</text>
-<text x='127.01' y='94.89' style='font-size: 9.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='21.50px' lengthAdjust='spacingAndGlyphs'>Rural</text>
-<text x='37.05' y='45.00' style='font-size: 13.00px;fill: #4A443E; font-family: "Liberation Sans";' textLength='441.66px' lengthAdjust='spacingAndGlyphs'>% con educación superior o más · Por cohorte de edad y zona · Censo 2022</text>
-<text x='37.05' y='59.04' style='font-size: 13.00px;fill: #4A443E; font-family: "Liberation Sans";' textLength='391.09px' lengthAdjust='spacingAndGlyphs'>La brecha urbano-rural se achica pero persiste en cada generación.</text>
-<text x='37.05' y='24.34' style='font-size: 18.00px; font-weight: bold;fill: #1A1512; font-family: "Liberation Sans";' textLength='397.16px' lengthAdjust='spacingAndGlyphs'>La universidad llegó al territorio, pero no igual</text>
-<text x='712.03' y='408.46' text-anchor='end' style='font-size: 9.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='365.34px' lengthAdjust='spacingAndGlyphs'>Fuente: Censo Nacional de Población y Vivienda 2022, ONE · Elaboración: Leonardo Mena</text>
-<text x='712.03' y='418.18' text-anchor='end' style='font-size: 9.00px;fill: #73695F; font-family: "Liberation Sans";' textLength='151.50px' lengthAdjust='spacingAndGlyphs'>leo8221.github.io/leonardo-mena-blog</text>
+<polyline points='39.25,357.95 39.25,121.15 ' style='stroke-width: 0.85; stroke: #D4C9BA; stroke-linecap: butt;' />
+<text x='30.19' y='350.83' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='15.86px' lengthAdjust='spacingAndGlyphs'>0%</text>
+<text x='30.19' y='305.98' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='22.22px' lengthAdjust='spacingAndGlyphs'>10%</text>
+<text x='30.19' y='261.14' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='22.22px' lengthAdjust='spacingAndGlyphs'>20%</text>
+<text x='30.19' y='216.29' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='22.22px' lengthAdjust='spacingAndGlyphs'>30%</text>
+<text x='30.19' y='171.44' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='22.22px' lengthAdjust='spacingAndGlyphs'>40%</text>
+<text x='30.19' y='126.59' text-anchor='end' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='22.22px' lengthAdjust='spacingAndGlyphs'>50%</text>
+<polyline points='36.02,347.19 39.25,347.19 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='36.02,302.34 39.25,302.34 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='36.02,257.49 39.25,257.49 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='36.02,212.64 39.25,212.64 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='36.02,167.79 39.25,167.79 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='36.02,122.95 39.25,122.95 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='39.25,357.95 712.03,357.95 ' style='stroke-width: 0.85; stroke: #D4C9BA; stroke-linecap: butt;' />
+<polyline points='116.88,361.19 116.88,357.95 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='246.26,361.19 246.26,357.95 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='375.64,361.19 375.64,357.95 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='505.02,361.19 505.02,357.95 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<polyline points='634.40,361.19 634.40,357.95 ' style='stroke-width: 0.64; stroke: #E6DFD5; stroke-linecap: butt;' />
+<text x='116.88' y='374.31' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='21.09px' lengthAdjust='spacingAndGlyphs'>65+</text>
+<text x='246.26' y='374.31' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='29.05px' lengthAdjust='spacingAndGlyphs'>55-64</text>
+<text x='375.64' y='374.31' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='29.05px' lengthAdjust='spacingAndGlyphs'>45-54</text>
+<text x='505.02' y='374.31' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='29.05px' lengthAdjust='spacingAndGlyphs'>35-44</text>
+<text x='634.40' y='374.31' text-anchor='middle' style='font-size: 10.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='29.05px' lengthAdjust='spacingAndGlyphs'>25-34</text>
+<text x='375.64' y='387.65' text-anchor='middle' style='font-size: 11.00px;fill: #4A443E; font-family: "DejaVu Sans";' textLength='91.94px' lengthAdjust='spacingAndGlyphs'>Cohorte de edad</text>
+<line x1='47.46' y1='93.08' x2='61.28' y2='93.08' style='stroke-width: 3.84; stroke: #6B7554; stroke-linecap: butt;' />
+<circle cx='54.37' cy='93.08' r='4.69' style='stroke-width: 0.84; stroke: #6B7554; fill: #6B7554;' />
+<line x1='110.42' y1='93.08' x2='124.25' y2='93.08' style='stroke-width: 3.84; stroke: #D4AC0D; stroke-linecap: butt;' />
+<circle cx='117.34' cy='93.08' r='4.69' style='stroke-width: 0.84; stroke: #D4AC0D; fill: #D4AC0D;' />
+<text x='69.49' y='96.36' style='font-size: 9.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='32.73px' lengthAdjust='spacingAndGlyphs'>Urbano</text>
+<text x='132.45' y='96.36' style='font-size: 9.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='23.27px' lengthAdjust='spacingAndGlyphs'>Rural</text>
+<text x='39.25' y='46.28' style='font-size: 13.00px;fill: #4A443E; font-family: "DejaVu Sans";' textLength='492.06px' lengthAdjust='spacingAndGlyphs'>% con educación superior o más · Por cohorte de edad y zona · Censo 2022</text>
+<text x='39.25' y='60.32' style='font-size: 13.00px;fill: #4A443E; font-family: "DejaVu Sans";' textLength='440.75px' lengthAdjust='spacingAndGlyphs'>La brecha urbano-rural se achica pero persiste en cada generación.</text>
+<text x='39.25' y='25.08' style='font-size: 18.00px; font-weight: bold;fill: #1A1512; font-family: "DejaVu Sans";' textLength='476.64px' lengthAdjust='spacingAndGlyphs'>La universidad llegó al territorio, pero no igual</text>
+<text x='712.03' y='408.45' text-anchor='end' style='font-size: 9.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='403.28px' lengthAdjust='spacingAndGlyphs'>Fuente: Censo Nacional de Población y Vivienda 2022, ONE · Elaboración: Leonardo Mena</text>
+<text x='712.03' y='418.17' text-anchor='end' style='font-size: 9.00px;fill: #73695F; font-family: "DejaVu Sans";' textLength='173.17px' lengthAdjust='spacingAndGlyphs'>leo8221.github.io/leonardo-mena-blog</text>
 </g>
 </g>
 <style id="lm-chart-theme">/* svglite escribe colores inline. Adaptamos papel, texto y luminosidad de la
