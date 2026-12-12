@@ -281,52 +281,22 @@
       "partners": [],
       "products": [
         {
-          "name": "Perlas finas (naturales) o cultivadas, piedras preciosas o semipreciosas, metales preciosos, chapados de metal precioso (plaqué) y manufacturas de estas materias; bisutería; monedas",
-          "share": 23.6,
-          "complexity": 628,
-          "signal": "DGA 2026"
+          "name": "Industriales",
+          "share": 72.9,
+          "complexity": 72.9,
+          "signal": "Exportaciones 2026"
         },
         {
-          "name": "Instrumentos y aparatos de óptica, fotografía o cinematografía, de medida, control o precisión; instrumentos y aparatos médicoquirúrgicos; partes y accesorios de estos instrumentos o aparatos",
-          "share": 13.8,
-          "complexity": 542.8,
-          "signal": "DGA 2026"
+          "name": "Minerales",
+          "share": 20.2,
+          "complexity": 20.2,
+          "signal": "Exportaciones 2026"
         },
         {
-          "name": "Tabaco y sucedáneo del tabaco elaborados",
-          "share": 9.7,
-          "complexity": 212.9,
-          "signal": "DGA 2026"
-        },
-        {
-          "name": "Maquinas y aparatos, material eléctrico y sus partes; aparatos para la grabación o la reproduccíon de sonido, aparatos para la grabación o la reproducción de imagenes y sonidos en televisión y las partes y accesorios de estos aparatos",
-          "share": 9.4,
-          "complexity": 66.9,
-          "signal": "DGA 2026"
-        },
-        {
-          "name": "Plástico y sus manufacturas",
-          "share": 4.8,
-          "complexity": 34.1,
-          "signal": "DGA 2026"
-        },
-        {
-          "name": "Prendas y complementos (accesorios), de vestir, de punto",
-          "share": 3.7,
-          "complexity": 387.7,
-          "signal": "DGA 2026"
-        },
-        {
-          "name": "Productos farmacéuticos",
-          "share": 3.6,
-          "complexity": 53.5,
-          "signal": "DGA 2026"
-        },
-        {
-          "name": "Fundición, hierro y acero",
-          "share": 3,
-          "complexity": 41.6,
-          "signal": "DGA 2026"
+          "name": "Agropecuarios",
+          "share": 6.9,
+          "complexity": 6.9,
+          "signal": "Exportaciones 2026"
         }
       ],
       "flows": [
@@ -821,17 +791,17 @@
     "name": "Atlas",
     "shortName": "Atlas"
   },
-  "generatedAt": "2026-12-11T11:33:01.368Z",
+  "generatedAt": "2026-12-12T11:45:16.022Z",
   "sourceRun": {
-    "generatedAt": "2026-12-11T11:32:55Z",
+    "generatedAt": "2026-12-12T11:45:08Z",
     "manifestVersion": 1,
     "summary": {
       "total": 20,
-      "downloaded": 11,
+      "downloaded": 9,
       "cached": 7,
       "verified": 2,
       "manual": 0,
-      "failed": 0
+      "failed": 2
     },
     "sources": [
       {
@@ -845,7 +815,7 @@
         "discovered": null,
         "selected": null,
         "downloaded": null,
-        "modifiedAt": "2026-12-11T11:22:50Z",
+        "modifiedAt": "2026-12-12T11:42:25Z",
         "md5": "",
         "usedBy": [
           "build-map-assets.R"
@@ -863,7 +833,7 @@
         "discovered": null,
         "selected": null,
         "downloaded": null,
-        "modifiedAt": "2026-12-11T11:32:48Z",
+        "modifiedAt": "2026-12-12T11:44:44Z",
         "md5": "d322c449484d8abc89587f4f804545d4",
         "usedBy": [
           "build-map-assets.R"
@@ -881,7 +851,7 @@
         "discovered": null,
         "selected": null,
         "downloaded": null,
-        "modifiedAt": "2026-12-11T11:32:48Z",
+        "modifiedAt": "2026-12-12T11:44:44Z",
         "md5": "e31818c3849d928234aa54ff0c62ad46",
         "usedBy": [
           "build-map-assets.R"
@@ -899,7 +869,7 @@
         "discovered": null,
         "selected": null,
         "downloaded": null,
-        "modifiedAt": "2026-12-11T11:22:50Z",
+        "modifiedAt": "2026-12-12T11:42:25Z",
         "md5": "",
         "usedBy": [
           "build-article-visuals.R"
@@ -917,7 +887,7 @@
         "discovered": null,
         "selected": null,
         "downloaded": null,
-        "modifiedAt": "2026-12-11T11:32:48Z",
+        "modifiedAt": "2026-12-12T11:44:44Z",
         "md5": "67ca1da92976758f59b314c16475206c",
         "usedBy": [
           "build-article-visuals.R"
@@ -935,7 +905,7 @@
         "discovered": null,
         "selected": null,
         "downloaded": null,
-        "modifiedAt": "2026-12-11T11:32:48Z",
+        "modifiedAt": "2026-12-12T11:44:44Z",
         "md5": "226b4db570fb0e107cf1d166450be3c1",
         "usedBy": [
           "build-article-visuals.R"
@@ -953,7 +923,7 @@
         "discovered": null,
         "selected": null,
         "downloaded": null,
-        "modifiedAt": "2026-12-11T11:32:48Z",
+        "modifiedAt": "2026-12-12T11:44:44Z",
         "md5": "d5b5f62dcb3b7295db679eda8ac64185",
         "usedBy": [
           "build-article-visuals.R"
@@ -971,7 +941,7 @@
         "discovered": null,
         "selected": null,
         "downloaded": null,
-        "modifiedAt": "2026-12-11T11:32:48Z",
+        "modifiedAt": "2026-12-12T11:44:44Z",
         "md5": "1978ad56bb09c68b463d86890fd87abc",
         "usedBy": [
           "build-article-visuals.R"
@@ -989,7 +959,7 @@
         "discovered": null,
         "selected": null,
         "downloaded": null,
-        "modifiedAt": "2026-12-11T11:32:48Z",
+        "modifiedAt": "2026-12-12T11:44:44Z",
         "md5": "e14445e6783730b92d7ae21c37a029a2",
         "usedBy": [
           "build-article-visuals.R"
@@ -1093,7 +1063,7 @@
         "kind": "dataset",
         "status": "downloaded",
         "required": false,
-        "bytes": 430897,
+        "bytes": 430958,
         "discovered": 44,
         "selected": 5,
         "downloaded": 5,
@@ -1111,7 +1081,7 @@
         "kind": "dataset",
         "status": "downloaded",
         "required": false,
-        "bytes": 359355,
+        "bytes": 359393,
         "discovered": 14,
         "selected": 1,
         "downloaded": 1,
@@ -1133,7 +1103,7 @@
         "discovered": null,
         "selected": null,
         "downloaded": null,
-        "modifiedAt": "2026-12-11T11:32:54Z",
+        "modifiedAt": "2026-12-12T11:44:49Z",
         "md5": "086979351b0bd4590c91a4762ce69a69",
         "usedBy": [
           "build-atlas-data.mjs"
@@ -1151,7 +1121,7 @@
         "discovered": null,
         "selected": null,
         "downloaded": null,
-        "modifiedAt": "2026-12-11T11:32:55Z",
+        "modifiedAt": "2026-12-12T11:44:49Z",
         "md5": "498d91580e23c366a428d54195b8e289",
         "usedBy": [
           "build-atlas-data.mjs"
@@ -1163,14 +1133,14 @@
         "label": "DGA - importaciones por capitulo",
         "mode": "url",
         "kind": "file",
-        "status": "downloaded",
+        "status": "download_failed",
         "required": false,
-        "bytes": 1112890,
+        "bytes": null,
         "discovered": null,
         "selected": null,
         "downloaded": null,
-        "modifiedAt": "2026-12-11T11:32:55Z",
-        "md5": "77ea99e05047e482a0140aff3e6b51a8",
+        "modifiedAt": "",
+        "md5": "",
         "usedBy": [
           "build-atlas-data.mjs"
         ],
@@ -1181,14 +1151,14 @@
         "label": "DGA - exportaciones por capitulo",
         "mode": "url",
         "kind": "file",
-        "status": "downloaded",
+        "status": "download_failed",
         "required": false,
-        "bytes": 1056092,
+        "bytes": null,
         "discovered": null,
         "selected": null,
         "downloaded": null,
-        "modifiedAt": "2026-12-11T11:32:55Z",
-        "md5": "52fd936ed9acb6fb1cc1271bd674844e",
+        "modifiedAt": "",
+        "md5": "",
         "usedBy": [
           "build-atlas-data.mjs"
         ],
@@ -1197,7 +1167,7 @@
     ]
   },
   "liveData": {
-    "generatedAt": "2026-12-11T11:32:56Z",
+    "generatedAt": "2026-12-12T11:45:10Z",
     "dataCutoff": {
       "macro": "Oct 2026",
       "policyRate": "Dic 2026",
