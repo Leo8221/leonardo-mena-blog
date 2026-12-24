@@ -4,19 +4,19 @@
     {
       "id": "usd",
       "label": "Dólar spot",
-      "value": "RD$ 61.21",
-      "delta": "+1.88 vs. mes anterior",
-      "meta": "Venta promedio mensual BCRD, Oct 2026",
-      "tone": "warn",
+      "value": "RD$ 60.72",
+      "delta": "-0.49 vs. mes anterior",
+      "meta": "Venta promedio mensual BCRD, Nov 2026",
+      "tone": "good",
       "module": "pulso-macro"
     },
     {
       "id": "inflation",
       "label": "Inflación interanual",
-      "value": "5.14%",
-      "delta": "Fuera de meta",
-      "meta": "IPC interanual BCRD, Oct 2026",
-      "tone": "warn",
+      "value": "4.91%",
+      "delta": "Dentro del rango meta",
+      "meta": "IPC interanual BCRD, Nov 2026",
+      "tone": "good",
       "module": "pulso-macro"
     },
     {
@@ -66,13 +66,6 @@
       ]
     },
     "macro": [
-      {
-        "period": "Ene 2026",
-        "dolar": 63.5063,
-        "inflacion": 4.984,
-        "imae": 3.1442,
-        "tpm": 5.25
-      },
       {
         "period": "Feb 2026",
         "dolar": 62.1964,
@@ -133,7 +126,14 @@
         "period": "Oct 2026",
         "dolar": 61.2123,
         "inflacion": 5.1431,
-        "imae": 5.4402,
+        "imae": 5.4447,
+        "tpm": 5.5
+      },
+      {
+        "period": "Nov 2026",
+        "dolar": 60.7188,
+        "inflacion": 4.9135,
+        "imae": 5.1422,
         "tpm": 5.5
       }
     ],
@@ -809,7 +809,7 @@
     ]
   },
   "liveDataCutoff": {
-    "macro": "Oct 2026",
+    "macro": "Nov 2026",
     "policyRate": "Dic 2026",
     "prices": "Nov 2026",
     "trade": "2026 T2",
@@ -821,9 +821,9 @@
     "name": "Atlas",
     "shortName": "Atlas"
   },
-  "generatedAt": "2026-12-23T01:59:20.373Z",
+  "generatedAt": "2026-12-24T02:16:08.636Z",
   "sourceRun": {
-    "generatedAt": "2026-12-23T01:59:14Z",
+    "generatedAt": "2026-12-24T02:16:04Z",
     "manifestVersion": 1,
     "summary": {
       "total": 20,
@@ -845,7 +845,7 @@
         "discovered": null,
         "selected": null,
         "downloaded": null,
-        "modifiedAt": "2026-12-23T01:57:01Z",
+        "modifiedAt": "2026-12-24T02:13:57Z",
         "md5": "",
         "usedBy": [
           "build-map-assets.R"
@@ -863,7 +863,7 @@
         "discovered": null,
         "selected": null,
         "downloaded": null,
-        "modifiedAt": "2026-12-23T01:59:06Z",
+        "modifiedAt": "2026-12-24T02:15:50Z",
         "md5": "d322c449484d8abc89587f4f804545d4",
         "usedBy": [
           "build-map-assets.R"
@@ -881,7 +881,7 @@
         "discovered": null,
         "selected": null,
         "downloaded": null,
-        "modifiedAt": "2026-12-23T01:59:06Z",
+        "modifiedAt": "2026-12-24T02:15:50Z",
         "md5": "e31818c3849d928234aa54ff0c62ad46",
         "usedBy": [
           "build-map-assets.R"
@@ -899,7 +899,7 @@
         "discovered": null,
         "selected": null,
         "downloaded": null,
-        "modifiedAt": "2026-12-23T01:57:01Z",
+        "modifiedAt": "2026-12-24T02:13:57Z",
         "md5": "",
         "usedBy": [
           "build-article-visuals.R"
@@ -917,7 +917,7 @@
         "discovered": null,
         "selected": null,
         "downloaded": null,
-        "modifiedAt": "2026-12-23T01:59:06Z",
+        "modifiedAt": "2026-12-24T02:15:50Z",
         "md5": "67ca1da92976758f59b314c16475206c",
         "usedBy": [
           "build-article-visuals.R"
@@ -935,7 +935,7 @@
         "discovered": null,
         "selected": null,
         "downloaded": null,
-        "modifiedAt": "2026-12-23T01:59:06Z",
+        "modifiedAt": "2026-12-24T02:15:50Z",
         "md5": "226b4db570fb0e107cf1d166450be3c1",
         "usedBy": [
           "build-article-visuals.R"
@@ -953,7 +953,7 @@
         "discovered": null,
         "selected": null,
         "downloaded": null,
-        "modifiedAt": "2026-12-23T01:59:06Z",
+        "modifiedAt": "2026-12-24T02:15:50Z",
         "md5": "d5b5f62dcb3b7295db679eda8ac64185",
         "usedBy": [
           "build-article-visuals.R"
@@ -971,7 +971,7 @@
         "discovered": null,
         "selected": null,
         "downloaded": null,
-        "modifiedAt": "2026-12-23T01:59:06Z",
+        "modifiedAt": "2026-12-24T02:15:50Z",
         "md5": "1978ad56bb09c68b463d86890fd87abc",
         "usedBy": [
           "build-article-visuals.R"
@@ -989,7 +989,7 @@
         "discovered": null,
         "selected": null,
         "downloaded": null,
-        "modifiedAt": "2026-12-23T01:59:06Z",
+        "modifiedAt": "2026-12-24T02:15:50Z",
         "md5": "e14445e6783730b92d7ae21c37a029a2",
         "usedBy": [
           "build-article-visuals.R"
@@ -1003,7 +1003,7 @@
         "kind": "dataset",
         "status": "downloaded",
         "required": false,
-        "bytes": 284046,
+        "bytes": 284333,
         "discovered": 39,
         "selected": 3,
         "downloaded": 3,
@@ -1093,7 +1093,7 @@
         "kind": "dataset",
         "status": "downloaded",
         "required": false,
-        "bytes": 285680,
+        "bytes": 285698,
         "discovered": 44,
         "selected": 5,
         "downloaded": 5,
@@ -1111,7 +1111,7 @@
         "kind": "dataset",
         "status": "downloaded",
         "required": false,
-        "bytes": 278830,
+        "bytes": 278310,
         "discovered": 14,
         "selected": 1,
         "downloaded": 1,
@@ -1133,7 +1133,7 @@
         "discovered": null,
         "selected": null,
         "downloaded": null,
-        "modifiedAt": "2026-12-23T01:59:13Z",
+        "modifiedAt": "2026-12-24T02:16:02Z",
         "md5": "47d58e15255c3d393ebf34e2c7549235",
         "usedBy": [
           "build-atlas-data.mjs"
@@ -1151,7 +1151,7 @@
         "discovered": null,
         "selected": null,
         "downloaded": null,
-        "modifiedAt": "2026-12-23T01:59:13Z",
+        "modifiedAt": "2026-12-24T02:16:02Z",
         "md5": "446e718f4b7abd1047983f616bd064cf",
         "usedBy": [
           "build-atlas-data.mjs"
@@ -1169,7 +1169,7 @@
         "discovered": null,
         "selected": null,
         "downloaded": null,
-        "modifiedAt": "2026-12-23T01:59:13Z",
+        "modifiedAt": "2026-12-24T02:16:03Z",
         "md5": "77ea99e05047e482a0140aff3e6b51a8",
         "usedBy": [
           "build-atlas-data.mjs"
@@ -1187,7 +1187,7 @@
         "discovered": null,
         "selected": null,
         "downloaded": null,
-        "modifiedAt": "2026-12-23T01:59:14Z",
+        "modifiedAt": "2026-12-24T02:16:04Z",
         "md5": "52fd936ed9acb6fb1cc1271bd674844e",
         "usedBy": [
           "build-atlas-data.mjs"
@@ -1197,9 +1197,9 @@
     ]
   },
   "liveData": {
-    "generatedAt": "2026-12-23T01:59:15Z",
+    "generatedAt": "2026-12-24T02:16:04Z",
     "dataCutoff": {
-      "macro": "Oct 2026",
+      "macro": "Nov 2026",
       "policyRate": "Dic 2026",
       "prices": "Nov 2026",
       "trade": "2026 T2",
@@ -1228,7 +1228,7 @@
         "label": "BCRD",
         "detail": "Series públicas del Banco Central: mercado cambiario, precios, política monetaria e IMAE.",
         "dataMode": "Automático",
-        "updated": "Series macro: Oct 2026; TPM: Dic 2026",
+        "updated": "Series macro: Nov 2026; TPM: Dic 2026",
         "methodology": [
           "Tipo de cambio: tasa de venta spot.",
           "Inflación: variación interanual del IPC.",
