@@ -421,7 +421,7 @@ gtag('config', 'G-W3JC0G3RJ1', { 'anonymize_ip': true});
 <h1>Efectivo: el rey de las transacciones</h1>
 <p>Juan se desplaza hacia su trabajo cada mañana en un concho, María compra los ingredientes para la comida del día en el colmado, Pedro juega la lotería en la esquina y Ana paga el combustible en la gasolinera. ¿Qué tienen en común estas actividades? Todas ellas se realizan mayormente en efectivo.</p>
 <p>Somos conscientes de que así funciona el país, pero ¿cómo se ve esa imagen una vez que la cuantificamos? Es aún más reveladora: todos pensamos en compras y transacciones de montos bajos, pero la realidad es que el efectivo domina en casi todos los rangos de monto.</p>
-<div class="cell">
+<div class="cell" data-original.code="grafico_guardado(&quot;grafico_hegemonia.rds&quot;, grid = &quot;x&quot;)">
 <div class="cell-output-display">
 <div id="fig-hegemonia-efectivo" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Gráfico de barras horizontales mostrando el porcentaje de uso de efectivo en 6 categorías. Colmados y bajo costo lidera con 91.2%, seguido de Alquiler (90.4%), Supermercados (86.7%), Servicios Públicos (86.1%), Combustible (78.3%) y Bienes de Alto Valor (79.3%). Las barras son color terracota.">
 <figure class="quarto-float quarto-float-fig figure">
@@ -448,7 +448,7 @@ De las transacciones de bajo costo se pagan en efectivo
 <h1>Desmitificando mitos: edad e ingresos</h1>
 <p>Una hipótesis común es que los jóvenes, más familiarizados con la tecnología, se inclinan fuertemente hacia métodos digitales de pago, mientras que los adultos mayores son los que inflan esos datos del efectivo. Esto tiene trampa. Si bien es cierto que los jóvenes tienden a usar más métodos digitales, el uso del efectivo sigue siendo alto en todos los grupos etarios.</p>
 <p>Nunca disminuye del 65%, incluso en los grupos más jóvenes de la encuesta, lo cual quiere decir que la mayoría de los jóvenes dominicanos también usan efectivo regularmente por razones que van más allá de la edad.</p>
-<div class="cell">
+<div class="cell" data-original.code="grafico_guardado(&quot;grafico_edades.rds&quot;)">
 <div class="cell-output-display">
 <div id="fig-hamaca-edad" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -463,7 +463,7 @@ Figura&nbsp;2: Análisis por edad: Se observa una ligera caída en la adultez me
 </div>
 </div>
 <p>Otro mito común es que los ingresos más altos se traducen en una mayor adopción de métodos digitales. Sin embargo, los datos muestran que incluso entre los grupos de mayores ingresos, el efectivo sigue siendo predominante. Aunque hay una ligera disminución en el uso del efectivo a medida que aumentan los ingresos, la mayoría de las personas en todos los niveles de ingresos continúan utilizando efectivo regularmente.</p>
-<div class="cell">
+<div class="cell" data-original.code="grafico_guardado(&quot;grafico_clase.rds&quot;, grid = &quot;n&quot;)">
 <div class="cell-output-display">
 <div id="fig-clase-social" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -488,7 +488,7 @@ Figura&nbsp;3: Análisis por ingreso: Se confirma que el uso de efectivo descien
 <section id="la-barrera-física-aquí-no-aceptamos-eso" class="level2">
 <h2 class="anchored" data-anchor-id="la-barrera-física-aquí-no-aceptamos-eso">1. La Barrera Física: “Aquí no aceptamos eso”</h2>
 <p>A menudo, el debate sobre la digitalización asume que el usuario tiene la libertad de elegir. Los datos de la ENIEF muestran que esa libertad es ilusoria en gran parte de la economía cotidiana. Muchos comercios, especialmente los pequeños, no aceptan pagos digitales. Esto crea una barrera física que obliga a los consumidores a recurrir al efectivo, independientemente de sus preferencias personales. Segun datos de la encuesta, un 22% de los encuestados mencionan que no usan métodos digitales porque “el comercio no los acepta”.</p>
-<div class="cell">
+<div class="cell" data-original.code="grafico_guardado(&quot;grafico_razones_rank.rds&quot;, grid = &quot;x&quot;)">
 <div class="cell-output-display">
 <div id="fig-razones-ranking" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -514,7 +514,7 @@ Figura&nbsp;4: Razones declaradas para el uso de efectivo. Aunque la convenienci
 <section id="los-motores-del-cambio-qué-pesa-más" class="level1">
 <h1>Los Motores del Cambio: ¿Qué pesa más?</h1>
 <p>Despues de observar estos datos, queda claro como el efectivo logra tal dominio en la economia dominicana. La pregunta logica luego de esto es una: ¿Que se puede hacer para cambiar esta realidad? y si bien es cierto el cambio cultural es un proceso lento, la infraestructura puede acelerarlo o frenarlo. Y es que mediante un pequeno modelo a partir de los datos de la encuesta, se puede observar como el simple hecho de tener una cuenta bancaria, aumenta en gran medida el hecho de utilizar metodos digitales de pago. Para ser aun más especificos, tener una cuenta bancaria aumenta en un 17 puntos porcentuales la probabilidad de usar metodos digitales de pago en transacciones cotidianas.</p>
-<div class="cell">
+<div class="cell" data-original.code="grafico_guardado(&quot;grafico_forest_blog.rds&quot;, grid = &quot;x&quot;)">
 <div class="cell-output-display">
 <div id="fig-resultados-modelo" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -547,7 +547,7 @@ Aumento en la probabilidad de ser digital al tener cuenta bancaria
 <strong>La Paradoja de la Educación:</strong> Un porcentaje considerable de personas con educación superior utilizan efectivo deliberadamente para un <strong>“mejor control de sus finanzas”</strong>. Esto sugiere que usan la “fricción” del efectivo como una herramienta de disciplina presupuestaria.
 </div>
 </div>
-<div class="cell">
+<div class="cell" data-original.code="grafico_guardado(&quot;grafico_control_educ.rds&quot;)">
 <div class="cell-output-display">
 <div id="fig-control-educacion" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">

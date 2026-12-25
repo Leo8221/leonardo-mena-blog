@@ -428,7 +428,7 @@ Efecto Precio: El caso del arroz
 </div></li>
 </ul>
 <p>Así podríamos continuar con muchos otros casos. Por esto, el PIB como indicador de producción es excelente; para medir qué tan bien vive la gente… no tanto.</p>
-<div class="cell">
+<div class="cell" data-original.code="[&quot;df_ejemplo <- data.frame(&quot;,&quot;  tipo = c(&quot;Gasolina (Gasto defensivo)&quot;, &quot;Mecánico (Reparación)&quot;, &quot;Salud (Estrés)&quot;),&quot;,&quot;  valor = c(60, 30, 10)&quot;,&quot;)&quot;,&quot;&quot;,&quot;ggplot(df_ejemplo, aes(x = reorder(tipo, -valor), y = valor, fill = tipo)) +&quot;,&quot;  geom_col(show.legend = FALSE, width = 0.6) +&quot;,&quot;  scale_fill_manual(values = c(pal$terracota, pal$plomo, pal$oliva)) +&quot;,&quot;  labs(&quot;,&quot;    title = &quot;Actividades que suman al PIB pero\nno al bienestar&quot;,&quot;,&quot;    subtitle = &quot;El costo de un 'tapón' en Santo Domingo&quot;,&quot;,&quot;    x = NULL, y = &quot;Pesos (simulados)&quot;&quot;,&quot;  ) +&quot;,&quot;  theme_lm()&quot;]">
 <div class="cell-output-display">
 <div id="fig-ejemplo" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Gráfico de barras que compara gastos defensivos como gasolina y mecánicos versus bienestar real.">
 <figure class="quarto-float quarto-float-fig figure">
